@@ -28,7 +28,7 @@ Mon Mar 25 20:25:16 UTC 2019
 ```
 ### show system memory
 Description goes here
-* Usage: `show system`
+* Usage: `show system memory`
 * Example:
 ```
 Example goes here
@@ -40,7 +40,7 @@ Additional examples goes here
 
 ### show system cpu
 Description goes here
-* Usage: `show system`
+* Usage: `show system cpu`
 * Example:
 ```
 Example goes here
@@ -52,7 +52,7 @@ Additional examples goes here
 
 ### show system processes
 Description goes here
-* Usage: `show system`
+* Usage: `show system processes`
 * Example:
 ```
 Example goes here
@@ -64,7 +64,7 @@ Additional examples goes here
 
 ### show system services
 Description goes here
-* Usage: `show system`
+* Usage: `show system services`
 * Example:
 ```
 Example goes here
@@ -136,6 +136,99 @@ etc.
 * Additional notes:
 
 
-
-
 # Interface configuration and show
+## Interface Show Commands
+### show interface status
+Show a brief summary of the interfaces
+* Usage: `show interface status`
+* Example:
+```
+#show interface status
+----------------------------------------------------------------
+Port            Description     Admin    Oper    Speed    MTU
+----------------------------------------------------------------
+Ethernet4       -               up       down     0       9100
+Ethernet8       Ethernet8       up       up       40G     9100
+Ethernet12      Ethernet12      up       up       40G     9100
+Ethernet16      -               up       down     40g     9100
+Ethernet20      -               down     down     0       9100
+Ethernet24      -               down     up       0       9100
+```
+* Additional notes:
+
+### show interface
+Display details about a specific interface.
+* Usage: `show interface <interface-id>`
+* Example:
+```
+#show interface Ethernet4
+Ethernet4 is [up/down], line protocol is [up/down]
+Hardware is Eth
+    
+Interface index is 12
+Internet address is 2.2.2.2/24
+Mode of IPv4 Address Assignment: MANUAL / not-set
+IP MTU 1532 bytes
+LineSpeed 40G, Auto-Negotiation off/on
+Input statistics:
+     0 packets, 0 octets
+     0 Multicasts, 0 Broadcasts, 0 Unicasts
+     0 error 0 discarded
+Output statistics:
+     0 packets, 0 octets
+     0 Multicasts, 0 Broadcasts, 0 Unicasts
+     0 error 0 discarded
+```
+* Additional notes:
+** Counters are not supported in the initial release.
+
+## Interface Configuration Commands
+These commands configure parameters for a given physical interface.
+### interface
+This command specifies the interface to be configured and puts you into the INTERFACE configuration mode
+* Usage: `interface <interface-id>`
+* Example: 
+```
+SONiC(config)# interface Ethernet4
+```
+
+### shutdown
+This commands activates or deactivates an interface
+* Usage: `[no] shutdown`
+* Example:
+```
+SONiC(config)# interface Ethernet4
+SONiC(config-if)# no shutdown
+```
+
+### mtu
+Configures the Maximum Transmission Unit size of the interface, in bytes.
+* Usage:
+* Example:
+```
+Example here
+```
+
+### description
+Provides a text-based description of the interface
+* Usage:
+* Example:
+```
+Example here
+```
+
+### ip address
+Configures the IPv4 address of the interface
+* Usage:
+* Example:
+```
+Example here
+```
+
+### ipv6 address
+Configures the IPv6 address of the interface
+* Usage:
+* Example:
+```
+Example here
+```
