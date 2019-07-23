@@ -132,7 +132,7 @@ Example goes here
 * Additional notes
 ### ACL rule configuration
 Configure an ACL rule
-* Usage: `seq <id> { permit | deny } [ tcp | udp ] [ src-prefix | any] { eq <src-port> } [ dst-prefix | any ] { eq <dst-port> } { dscp <value> } [ fin | syn | rst | psh | ack | urg ]
+* Usage: `seq <id> { permit | deny } [ tcp | udp ] [ src-prefix | any] { eq <src-port> } [ dst-prefix | any ] { eq <dst-port> } { dscp <value> } [ fin | syn | rst | psh | ack | urg ]`
 * Example:
 ``` 
 Example goes here
