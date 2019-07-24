@@ -100,7 +100,7 @@ This section explains the various show commands and configuration commands avail
 ## ACL Show Commands
 ### show ip access-lists
 Displays list of inbound/outbound ACL tables. If a table-name is given, 
-* Usage: `show ip access-lists { in | out } [ACL-table-name]`
+* Usage: `show ip access-lists [ACL-table-name]`
 * Example:
 ```
 # show ip access-lists
@@ -115,7 +115,6 @@ ip access-list ACL2
      2 permit tcp 12.1.1.2/32 eq 102 22.1.1.2/32 eq 202 dscp 2
 ip access-list ACL3
      1 permit tcp 0.0.0.0/0 0.0.0.0/0 eq 24
-
 
 ```
 * Example:
