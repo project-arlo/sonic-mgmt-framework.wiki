@@ -10,7 +10,7 @@ Table of Contents
 The CLI provides an industry-standard way of configuring various functions of the switch. This document provides a list of supported commands, with a general description of the command, its arguments, and caveats.
 
 ## REST/gNMI
-SONiC may also be configured and administered via a REST API and a gRPC Network Management Interface (gNMI) using the OpenConfig data model. Supported data models are documented in the [OpenConfig Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/OpenConfig-Object-Reference).
+SONiC may also be configured and administered via a REST API and a gRPC Network Management Interface (gNMI) using the OpenConfig data model. Supported data models are documented in the [OpenConfig Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference).
 
 # Basic Configuration and Show
 
