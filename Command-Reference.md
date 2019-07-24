@@ -120,7 +120,7 @@ ip access-list ACL3
 * Example:
 ```
 # show ip access-lists ACL2
-ip access-list MyACL2
+ip access-list ACL2
      1 permit tcp 12.1.1.1/32 eq 101 22.1.1.1/32 eq 201 dscp 1
      2 permit tcp 12.1.1.2/32 eq 102 22.1.1.2/32 eq 202 dscp 2
 ```
