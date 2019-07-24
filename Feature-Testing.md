@@ -68,18 +68,18 @@ REST paths tested using the Swagger UI
 | system/memory | empty | ✔️ | |
 | system/memory | physical | ✔️ | |
 | system/memory | reserved | ✔️ | |
-| system/cpus/state/[user/kernel/idle] | empty | ✔️ | |
-| system/cpus/state/[user/kernel/idle] | instant | ❌  | Individual attributes not tested due to defect in translib |
+| system/cpus/state/\[user/kernel/idle\] | empty | ✔️ | |
+| system/cpus/state/\[user/kernel/idle\] | instant | ❌  | Individual attributes not tested due to defect in translib |
 | system/processes |  | ✔️ | |
-| system/processes/<pid>/state |  | ✔️ | |
-| system/processes/<pid>/state | Name  | ✔️ | |
-| system/processes/<pid>/state | starttime | ✔️ | |
-| system/processes/<pid>/state | uptime | ✔️ | |
-| system/processes/<pid>/state | cpu-usage-user | ✔️ | |
-| system/processes/<pid>/state | cpu-usage-system | ✔️ | |
-| system/processes/<pid>/state | memory-usage | ✔️ | |
-| system/processes/<pid>/state | memory-utilization | ✔️ | |
-| system/processes/<pid>/state | pid | ✔️ | |
+| system/processes/\<pid\>/state |  | ✔️ | |
+| system/processes/\<pid\>/state | Name  | ✔️ | |
+| system/processes/\<pid\>/state | starttime | ✔️ | |
+| system/processes/\<pid\>/state | uptime | ✔️ | |
+| system/processes/\<pid\>/state | cpu-usage-user | ✔️ | |
+| system/processes/\<pid\>/state | cpu-usage-system | ✔️ | |
+| system/processes/\<pid\>/state | memory-usage | ✔️ | |
+| system/processes/\<pid\>/state | memory-utilization | ✔️ | |
+| system/processes/\<pid\>/state | pid | ✔️ | |
 
 ## openconfig-interface
 
