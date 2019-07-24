@@ -2,11 +2,11 @@ This page documents the feature testing done so far in Project Arlo features. Th
 
 # Table of Contents:
 * [OpenConfig Models](#openconfig-models)
-** [openconfig-platform](#openconfig-platform)
-** [openconfig-system](#openconfig-system)
-** [openconfig-interface](#openconfig-interface)
-** [openconfig-acl](#openconfig-acl)
-** [openconfig-lldp](#openconfig-lldp)
+    * [openconfig-platform](#openconfig-platform)
+    * [openconfig-system](#openconfig-system)
+    * [openconfig-interface](#openconfig-interface)
+    * [openconfig-acl](#openconfig-acl)
+    * [openconfig-lldp](#openconfig-lldp)
 
 # OpenConfig Models
 This section covers feature testing for the OpenConfig models supported in Project Arlo.
