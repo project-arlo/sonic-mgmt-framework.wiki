@@ -142,10 +142,13 @@ Additional example goes here etc.
 ## ACL Configuration Commands
 ### ip access-list 
 Configure an access-list table
-* Usage: `Usage goes here`
+* Usage: Creating IPv4 ACL table
 * Example:
 ```
-Example goes here
+sonic# configure terminal
+sonic(config)#
+sonic(config)# ip access-list ACL4
+Success
 ```
 * Additional notes
 ### ACL rule configuration
