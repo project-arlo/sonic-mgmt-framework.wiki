@@ -166,7 +166,7 @@ Success
 ```
 * Additional example:
 ```
-sonic(config-ipv4-acl)# seq 1 permit tcp any any dst-eq 24
+sonic(config-ipv4-acl)# seq 2 permit tcp any any dst-eq 24
 Success
 ```
 * Additional notes:
