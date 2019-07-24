@@ -21,25 +21,28 @@ Date tested: 2019/07/23
 | `show platform`   | Displays platform information about components like PSU, fans, and temperature sensors  | ✔️   |  |
 | `show platform syseeprom`  | Displays system eeprom information  | ✔️    |    |
 
-### Tested REST paths
+### YANG object testing
 Date tested: 2019/07/23
+
 REST paths tested using the Swagger UI
 
-| Object | Attribute | Result | Notes |
-|:---|:---|:---|:---|
-| components/component | empty | ✔️ |  |
-| components/component | removable | ✔️ | |
-| components/component | name | ✔️ | |
-| components/component | operstatus | ✔️ | |
-| components/component | location | ✔️ | |
-| components/component | id | ✔️ | |
-| components/component | partno| ✔️ | |
-| components/component | serialno | ✔️ | |
-| components/component | mfgdate | ✔️ | |
-| components/component | hardwareversion | ✔️ | |
-| components/component | description | ✔️ | |
-| components/component | mfgname | ✔️ | |
-| components/component | software version | ✔️ | |
+gNMI paths tested using gnmi-client CLI utility
+
+| Object | Attribute | REST Result | gNMI Result | Notes |
+|:---|:---|:---|:---|:---|
+| components/component | empty | ✔️ | | |
+| components/component | removable | ✔️ | | |
+| components/component | name | ✔️ | | |
+| components/component | operstatus | ✔️ | | |
+| components/component | location | ✔️ | | |
+| components/component | id | ✔️ | | |
+| components/component | partno| ✔️ | | |
+| components/component | serialno | ✔️ | | |
+| components/component | mfgdate | ✔️ | | |
+| components/component | hardwareversion | ✔️ | | |
+| components/component | description | ✔️ | | |
+| components/component | mfgname | ✔️ | | |
+| components/component | software version | ✔️ | | |
 
 
 ## openconfig-system
@@ -55,31 +58,34 @@ Date tested: 2019/07/23
 | `show system processes`  | Show all processes running in the host system  | ✔️    |    |
 | `show system processes pid <pid>`  | Show specific process information  | ✔️    |    |
 
-### Tested REST paths
+### YANG object testing
 Date tested: 2019/07/23
+
 REST paths tested using the Swagger UI
 
-| Object | Attribute | Result | Notes |
-|:---|:---|:---|:---|
-| system/state | empty | ✔️ | |
-| system/state | hostname | ✔️ | |
-| system/state | currentdatetime | ✔️ | |
-| system/state | boottime | ✔️ | |
-| system/memory | empty | ✔️ | |
-| system/memory | physical | ✔️ | |
-| system/memory | reserved | ✔️ | |
-| system/cpus/state/\[user/kernel/idle\] | empty | ✔️ | |
-| system/cpus/state/\[user/kernel/idle\] | instant | ❌  | Individual attributes not tested due to defect in translib |
-| system/processes |  | ✔️ | |
-| system/processes/\<pid\>/state |  | ✔️ | |
-| system/processes/\<pid\>/state | Name  | ✔️ | |
-| system/processes/\<pid\>/state | starttime | ✔️ | |
-| system/processes/\<pid\>/state | uptime | ✔️ | |
-| system/processes/\<pid\>/state | cpu-usage-user | ✔️ | |
-| system/processes/\<pid\>/state | cpu-usage-system | ✔️ | |
-| system/processes/\<pid\>/state | memory-usage | ✔️ | |
-| system/processes/\<pid\>/state | memory-utilization | ✔️ | |
-| system/processes/\<pid\>/state | pid | ✔️ | |
+gNMI paths tested using gnmi-client CLI utility
+
+| Object | Attribute | REST Result | gNMI Result | Notes |
+|:---|:---|:---|:---|:---|
+| system/state | empty | ✔️ | | |
+| system/state | hostname | ✔️ | | |
+| system/state | currentdatetime | ✔️ | | |
+| system/state | boottime | ✔️ | | |
+| system/memory | empty | ✔️ | | |
+| system/memory | physical | ✔️ | | |
+| system/memory | reserved | ✔️ | | |
+| system/cpus/state/\[user/kernel/idle\] | empty | ✔️ | | |
+| system/cpus/state/\[user/kernel/idle\] | instant | ❌  | | Individual attributes not tested due to defect in translib |
+| system/processes |  | ✔️ | | |
+| system/processes/\<pid\>/state |  | ✔️ | | |
+| system/processes/\<pid\>/state | Name  | ✔️ | | |
+| system/processes/\<pid\>/state | starttime | ✔️ | | |
+| system/processes/\<pid\>/state | uptime | ✔️ | | |
+| system/processes/\<pid\>/state | cpu-usage-user | ✔️ | | |
+| system/processes/\<pid\>/state | cpu-usage-system | ✔️ | | |
+| system/processes/\<pid\>/state | memory-usage | ✔️ | | |
+| system/processes/\<pid\>/state | memory-utilization | ✔️ | | |
+| system/processes/\<pid\>/state | pid | ✔️ | | |
 
 ## openconfig-interface
 
@@ -91,14 +97,17 @@ Date tested: 2019/07/23
 |`command` | commandDescription | ✔️  or ❌  | testcase notes |
 |`command` | commandDescription | ✔️  or ❌  | testcase notes |
 
-### Tested REST paths
+### YANG object testing
 Date tested: 2019/07/23
+
 REST paths tested using the Swagger UI
 
-| Object | Attribute | Result | Notes |
-|:---|:---|:---|:---|
-| object-path | attributeName | ✔️ or ❌ | testcase notes |
-| object-path | attributeName | ✔️ or ❌ | testcase notes |
+gNMI paths tested using gnmi-client CLI utility
+
+| Object | Attribute | REST Result | gNMI Result | Notes |
+|:---|:---|:---|:---|:---|
+| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
 
 ## openconfig-acl
 
@@ -110,14 +119,17 @@ Date tested: 2019/07/23
 |`command` | commandDescription | ✔️  or ❌  | testcase notes |
 |`command` | commandDescription | ✔️  or ❌  | testcase notes |
 
-### Tested REST paths
+### YANG object testing
 Date tested: 2019/07/23
+
 REST paths tested using the Swagger UI
 
-| Object | Attribute | Result | Notes |
-|:---|:---|:---|:---|
-| object-path | attributeName | ✔️ or ❌ | testcase notes |
-| object-path | attributeName | ✔️ or ❌ | testcase notes |
+gNMI paths tested using gnmi-client CLI utility
+
+| Object | Attribute | REST Result | gNMI Result | Notes |
+|:---|:---|:---|:---|:---|
+| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
 
 ## openconfig-lldp
 
@@ -129,14 +141,17 @@ Date tested:
 |`command` | commandDescription | ✔️  or ❌  | testcase notes |
 |`command` | commandDescription | ✔️  or ❌  | testcase notes |
 
-### Tested REST paths
+### YANG object testing
 Date tested: 
+
 REST paths tested using the Swagger UI
 
-| Object | Attribute | Result | Notes |
-|:---|:---|:---|:---|
-| object-path | attributeName | ✔️ or ❌ | testcase notes |
-| object-path | attributeName | ✔️ or ❌ | testcase notes |
+gNMI paths tested using gnmi-client CLI utility
+
+| Object | Attribute | REST Result | gNMI Result | Notes |
+|:---|:---|:---|:---|:---|
+| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
 
 
 
