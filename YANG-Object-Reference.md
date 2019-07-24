@@ -1,4 +1,4 @@
-This is a list of supported OpenConfig YANG objects that are currently supported.
+This is a list of supported YANG objects that are currently supported.
 
 # [openconfig-system.yang](https://github.com/openconfig/public/blob/master/release/models/system/openconfig-system.yang)
 Model for managing system-wide services and functions on network devices.
