@@ -1,0 +1,142 @@
+This page documents the feature testing done so far in Project Arlo features. The intention is just to describe the coverage of manual test cases that have been run so far, not necessarily to thoroughly document and provide evidence.
+
+# Table of Contents:
+* [OpenConfig Models](#openconfig-models)
+** [openconfig-platform](#openconfig-platform)
+** [openconfig-system](#openconfig-system)
+** [openconfig-interface](#openconfig-interface)
+** [openconfig-acl](#openconfig-acl)
+** [openconfig-lldp](#openconfig-lldp)
+
+# OpenConfig Models
+This section covers feature testing for the OpenConfig models supported in Project Arlo.
+
+## openconfig-platform
+
+### Tested CLI commands:
+Date tested: 2019/07/23
+
+| Command   | Description   | Result   | Notes |
+|:---|:---|:---|:---|
+| `show platform`   | Displays platform information about components like PSU, fans, and temperature sensors  | ✔️   |  |
+| `show platform syseeprom`  | Displays system eeprom information  | ✔️    |    |
+
+### Tested REST paths
+Date tested: 2019/07/23
+REST paths tested using the Swagger UI
+
+| Object | Attribute | Result | Notes |
+|:---|:---|:---|:---|
+| components/component | empty | ✔️ |  |
+| components/component | removable | ✔️ | |
+| components/component | name | ✔️ | |
+| components/component | operstatus | ✔️ | |
+| components/component | location | ✔️ | |
+| components/component | id | ✔️ | |
+| components/component | partno| ✔️ | |
+| components/component | serialno | ✔️ | |
+| components/component | mfgdate | ✔️ | |
+| components/component | hardwareversion | ✔️ | |
+| components/component | description | ✔️ | |
+| components/component | mfgname | ✔️ | |
+| components/component | software version | ✔️ | |
+
+
+## openconfig-system
+
+### Tested CLI commands:
+Date tested: 2019/07/23
+
+| Command   | Description   | Result   | Notes |
+|:---|:---|:---|:---|
+| `show system`   | Show system info hostname, currenttime, boottime  | ✔️   |  |
+| `show system memory`  | Show total/used memory info  | ✔️    |    |
+| `show system cpu`  | Show CPU usage (user/kernel/idle) percentages | ✔️    |    |
+| `show system processes`  | Show all processes running in the host system  | ✔️    |    |
+| `show system processes pid <pid>`  | Show specific process information  | ✔️    |    |
+
+### Tested REST paths
+Date tested: 2019/07/23
+REST paths tested using the Swagger UI
+
+| Object | Attribute | Result | Notes |
+|:---|:---|:---|:---|
+| system/state | empty | ✔️ | |
+| system/state | hostname | ✔️ | |
+| system/state | currentdatetime | ✔️ | |
+| system/state | boottime | ✔️ | |
+| system/memory | empty | ✔️ | |
+| system/memory | physical | ✔️ | |
+| system/memory | reserved | ✔️ | |
+| system/cpus/state/[user/kernel/idle] | empty | ✔️ | |
+| system/cpus/state/[user/kernel/idle] | instant | ❌  | Individual attributes not tested due to defect in translib |
+| system/processes |  | ✔️ | |
+| system/processes/<pid>/state |  | ✔️ | |
+| system/processes/<pid>/state | Name  | ✔️ | |
+| system/processes/<pid>/state | starttime | ✔️ | |
+| system/processes/<pid>/state | uptime | ✔️ | |
+| system/processes/<pid>/state | cpu-usage-user | ✔️ | |
+| system/processes/<pid>/state | cpu-usage-system | ✔️ | |
+| system/processes/<pid>/state | memory-usage | ✔️ | |
+| system/processes/<pid>/state | memory-utilization | ✔️ | |
+| system/processes/<pid>/state | pid | ✔️ | |
+
+## openconfig-interface
+
+### Tested CLI commands:
+Date tested: 2019/07/23
+
+| Command   | Description   | Result   | Notes |
+|:---|:---|:---|:---|
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+
+### Tested REST paths
+Date tested: 2019/07/23
+REST paths tested using the Swagger UI
+
+| Object | Attribute | Result | Notes |
+|:---|:---|:---|:---|
+| object-path | attributeName | ✔️ or ❌ | testcase notes |
+| object-path | attributeName | ✔️ or ❌ | testcase notes |
+
+## openconfig-acl
+
+### Tested CLI commands:
+Date tested: 2019/07/23
+
+| Command   | Description   | Result   | Notes |
+|:---|:---|:---|:---|
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+
+### Tested REST paths
+Date tested: 2019/07/23
+REST paths tested using the Swagger UI
+
+| Object | Attribute | Result | Notes |
+|:---|:---|:---|:---|
+| object-path | attributeName | ✔️ or ❌ | testcase notes |
+| object-path | attributeName | ✔️ or ❌ | testcase notes |
+
+## openconfig-lldp
+
+### Tested CLI commands:
+Date tested: 
+
+| Command   | Description   | Result   | Notes |
+|:---|:---|:---|:---|
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+
+### Tested REST paths
+Date tested: 
+REST paths tested using the Swagger UI
+
+| Object | Attribute | Result | Notes |
+|:---|:---|:---|:---|
+| object-path | attributeName | ✔️ or ❌ | testcase notes |
+| object-path | attributeName | ✔️ or ❌ | testcase notes |
+
+
+
