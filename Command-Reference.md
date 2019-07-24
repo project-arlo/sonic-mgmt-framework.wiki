@@ -103,11 +103,27 @@ Displays list of inbound/outbound ACL tables. If a table-name is given,
 * Usage: `show ip access-lists { in | out } [ACL-table-name]`
 * Example:
 ```
-Example goes here
+# show ip access-lists
+ip access-list ACL1
+     1 permit icmp 11.1.1.1/32 21.1.1.1/32 dscp 1
+     2 deny tcp 11.1.1.2/32 eq 102 21.1.1.2/32 eq 202 fin dscp 2
+     3 permit pim 11.1.1.3/32 21.1.1.3/32 dscp 3
+     4 deny tcp 11.1.1.4/32 21.1.1.4/32 dscp 4
+     5 permit tcp 11.1.1.5/32 21.1.1.5/32 dscp 5
+ip access-list ACL2
+     1 permit tcp 12.1.1.1/32 eq 101 22.1.1.1/32 eq 201 dscp 1
+     2 permit tcp 12.1.1.2/32 eq 102 22.1.1.2/32 eq 202 dscp 2
+ip access-list ACL3
+     1 permit tcp 0.0.0.0/0 0.0.0.0/0 eq 24
+
+
 ```
 * Example:
 ```
-Additional example goes here etc.
+# show ip access-lists ACL2
+ip access-list MyACL2
+     1 permit tcp 12.1.1.1/32 eq 101 22.1.1.1/32 eq 201 dscp 1
+     2 permit tcp 12.1.1.2/32 eq 102 22.1.1.2/32 eq 202 dscp 2
 ```
 * Additional notes:
 
@@ -135,14 +151,21 @@ Example goes here
 * Additional notes
 ### ACL rule configuration
 Configure an ACL rule
-* Usage: `seq <id> { permit | deny } [ tcp | udp ] [ src-prefix | any] { eq <src-port> } [ dst-prefix | any ] { eq <dst-port> } { dscp <value> } [ fin | syn | rst | psh | ack | urg ]`
+* Usage: `seq <id> { permit | deny } [ tcp | udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
 * Example:
 ``` 
-Example goes here
+sonic# configure terminal
+sonic(config)#
+sonic(config)# ip access-list ACL4
+Success
+sonic(config-ipv4-acl)# seq 1 permit tcp 4.4.4.4/24 5.5.5.5/24 fin ack dst-eq 100
+Success
+
 ```
 * Additional example:
 ```
-etc.
+sonic(config-ipv4-acl)# seq 1 permit tcp any any dst-eq 24
+Success
 ```
 * Additional notes:
 
