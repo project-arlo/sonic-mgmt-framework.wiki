@@ -251,7 +251,7 @@ Configure User Datagram Protocol (UDP) ACL rule
 sonic(config-ipv4-acl)# seq 2 permit udp any any
 Success
 ```
-**Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**
+Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule
 * Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
 * example:
 ```
