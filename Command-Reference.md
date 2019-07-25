@@ -282,19 +282,16 @@ To apply an IPv4 access control list (ACL) to a Layer 3 interface.
 sonic# configure terminal
 sonic(config)# interface Ethernet 0
 sonic(conf-if-Ethernet0)# ip access-group ip-acl1 in
-Success
-
 ```
-* Example to apply Egress IPv4 ACL to an interface:
+* Example to apply Egress IPv4 ACL to an Ethernet interface 4:
 ```
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# ip access-group test5-out1 out
-Success
 ```
-* Example to to remove an IPv4 ACL named ACL2 from Ethernet interface 4
+* Example to to remove an IPv4 ACL named ACL2 from Ethernet interface 4:
 ```
 sonic(config)# interface Ethernet 4
-sonic(conf-if-Ethernet4)# no ip access-group out
+sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 ```
 # Interface configuration and show
 ## Interface Show Commands
