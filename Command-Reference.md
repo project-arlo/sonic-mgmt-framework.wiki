@@ -259,7 +259,7 @@ Success
 ```
 ```
 Configure Internet Control Message Protocol (ICMP) ACL rule
-* Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}'
+* Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
 * example:
 ```
 sonic(config-ipv4-acl)# seq 1 permit icmp 3.3.3.3/24 5.5.5.5/24 dscp 10
