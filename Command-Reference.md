@@ -439,6 +439,8 @@ This commands activates or deactivates an interface
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# no shutdown
 Success
+SONiC(conf-if-Ethernet4)# shutdown
+Success
 ```
 
 ### mtu
