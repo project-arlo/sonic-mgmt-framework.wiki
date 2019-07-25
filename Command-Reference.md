@@ -212,10 +212,6 @@ Ingress IP access-list ACL1 on Ethernet0
 Egress IP access-list ACL3 on Ethernet4
 
 ```
-* Example:
-```
-Additional example goes here etc.
-```
 * Additional notes:
 
 ## ACL Configuration Commands
