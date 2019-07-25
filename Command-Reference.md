@@ -258,7 +258,7 @@ Success
 * Additional example:
 ```
 ```
-_**Configure Internet Control Message Protocol (ICMP) ACL rule**_
+_**Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**_
 * Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
 * example:
 ```
@@ -272,7 +272,16 @@ Success
 ```
 
 * Additional notes:
-
+_**Supported protocol numbers:**_
+Internet Control Message Protocol(ICMP) – 1
+Internet Group Membership Protocol (IGMP) – 2 
+Transmission Control Protocol (TCP) – 6
+User Datagram Protocol (UDP) – 17
+Resource Reservation Protocol (RSVP) – 46
+Generic Routing Encapsulation (GRE) – 47
+Authentication header (AUTH) – 51
+Protocol Independent Multicast (PIM) – 103
+Layer Two Tunneling Protocol v.3 (L2TP) – 115
 
 # Interface configuration and show
 ## Interface Show Commands
