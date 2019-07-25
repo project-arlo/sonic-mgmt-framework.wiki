@@ -295,7 +295,7 @@ Ethernet24          -                   up             down           40GB      
 ```
 ### show interface Ethernet {id}
 Display details about a specific interface.
-* Usage: `show interface Ethernet <interface-id>`
+* Usage: `show interface Ethernet {id}`
 * Example:
 ```
 #show interface Ethernet 44
