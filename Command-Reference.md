@@ -300,23 +300,26 @@ Display details about a specific interface.
 * Usage: `show interface <interface-id>`
 * Example:
 ```
-#show interface Ethernet4
-Ethernet4 is [up/down], line protocol is [up/down]
+#show interface Ethernet 44
+Ethernet44 is up, line protocol is down
 Hardware is Eth
-    
-Interface index is 12
-Internet address is 2.2.2.2/24
-Mode of IPv4 Address Assignment: MANUAL / not-set
-IP MTU 1532 bytes
-LineSpeed 40G, Auto-Negotiation off/on
+
+Interface index is 11
+IPV4 address is 44.2.3.4/24
+Mode of IPV4 address assignment: MANUAL
+IPV6 address is a::e/64
+Mode of IPV6 address assignment: MANUAL
+IP MTU 9100 bytes
+LineSpeed 40GB, Auto-negotiation off
 Input statistics:
-     0 packets, 0 octets
-     0 Multicasts, 0 Broadcasts, 0 Unicasts
-     0 error 0 discarded
+        0 packets, 0 octets
+        0 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
 Output statistics:
-     0 packets, 0 octets
-     0 Multicasts, 0 Broadcasts, 0 Unicasts
-     0 error 0 discarded
+        0 packets, 0 octets
+        0 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+
 ```
 * Additional notes:
 ** Counters are not supported in the initial release.
