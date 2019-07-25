@@ -374,6 +374,24 @@ Output statistics:
         0 Multicasts, 0 Broadcasts, 0 Unicasts
         0 error, 0 discarded
 ```
+```
+#show interface counters
+sonic# show interface counters
+------------------------------------------------------------------------------------------------
+Interface      State     RX_OK     RX_ERR    RX_DRP    TX_OK     TX_ERR    TX_DRP
+------------------------------------------------------------------------------------------------
+Ethernet0      D         0         0         0         0         0         0
+Ethernet4      U         1064      0         0         438       0         0
+Ethernet8      D         0         0         0         0         0         0
+Ethernet12     D         0         0         0         0         0         0
+Ethernet16     D         0         0         0         0         0         0
+Ethernet20     D         0         0         0         0         0         0
+Ethernet24     D         0         0         0         0         0         0
+Ethernet28     D         0         0         0         0         0         0
+Ethernet32     U         431       0         0         438       0         0
+Ethernet36     D         0         0         0         0         0         0
+Ethernet40     D         0         0         0         0         0         0
+````
 ## Interface Configuration Commands
 These commands configure parameters for a given physical interface.
 ### interface
