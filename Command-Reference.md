@@ -423,12 +423,12 @@ Ethernet40     D         0         0         0         0         0         0
 ````
 ## Interface Configuration Commands
 These commands configure parameters for a given physical interface.
-### interface
+### interface Ethernet
 This command specifies the interface to be configured and puts you into the INTERFACE configuration mode
-* Usage: `interface <interface-id>`
-* Example: 
+* Usage: `interface Ethernet <id>`
+* Example: `interface Ethernet 4`
 ```
-SONiC(config)# interface Ethernet4
+SONiC(config)# interface Ethernet 4
 ```
 
 ### shutdown
