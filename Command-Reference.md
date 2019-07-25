@@ -18,31 +18,35 @@ SONiC may also be configured and administered via a REST API and a gRPC Network 
 This sub-section explains some set of sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
 
 ### show system
-Description goes here
+Displays system details like host name, current time and boot time
 * Usage: `show system`
 * Example:
 ```
-Example goes here
+sonic# show system
+-----------------------------------------------------------
+Attribute            Value/State
+-----------------------------------------------------------
+Hostname            :sonic
+Boot Time           :1563911113
+Current Datetime    :2019-07-24 18:34:43+00:00
+Domain Name         :None
+
 ```
 * Example:
 ```
 Additional examples goes here
 ```
-
-### show system clock
-This command displays the current date and time configured on the system
-* Usage: `show system clock`
-* Example:
-```
-SONiC# show system clock
-Mon Mar 25 20:25:16 UTC 2019
-```
 ### show system memory
-Description goes here
+Display memory usage and availability information
 * Usage: `show system memory`
 * Example:
 ```
-Example goes here
+sonic# show system memory
+-----------------------------------------------------------
+Attribute            Value/State
+-----------------------------------------------------------
+Used                :1304976
+Total               :8162872
 ```
 * Example:
 ```
@@ -50,11 +54,20 @@ Additional examples goes here
 ```
 
 ### show system cpu
-Description goes here
+Displays CPU usage details per core and consolidated CPU usage
 * Usage: `show system cpu`
 * Example:
 ```
-Example goes here
+sonic# show system cpu
+----------------------------------------------------------------------
+CPU                 %KERNEL             %USER               %IDLE
+----------------------------------------------------------------------
+CPU-total            17                   17                   62
+CPU-1                17                   17                   62
+CPU-2                17                   16                   63
+CPU-3                17                   16                   62
+CPU-4                17                   17                   61
+
 ```
 * Example:
 ```
@@ -62,23 +75,65 @@ Additional examples goes here
 ```
 
 ### show system processes
-Description goes here
+Displays brief information about all the processes running in the host system.
 * Usage: `show system processes`
 * Example:
 ```
-Example goes here
+sonic# show system processes
+--------------------------------------------------------------------------
+PID       %CPU      %MEMORY   MEM-USAGE(Bytes)      NAME
+--------------------------------------------------------------------------
+1          0           0          58761216    /sbin/init
+10         0           0          0           [lru-add-drain]
+100        0           0          0           [scsi_eh_0]
+1000       0           0          409763840   docker
+101        0           0          0           [scsi_tmf_0]
+10179      0           0          12124160    /bin/bash
+102        0           0          0           [scsi_eh_1]
+10217      0           0          42135552    python
+103        0           0          0           [scsi_tmf_1]
+107        0           0          0           [bioset]
+10862      0           0          256139264   /usr/sbin/rsyslogd
+109        0           0          0           [kworker/3:1H]
+11         0           0          0           [watchdog/0]
+110        0           0          0           [kworker/2:1H]
+11044      0           0          111427584   containerd-shim
+11088      0           0          109920256   containerd-shim
+111        0           0          0           [kworker/0:1H]
+11119      0           0          109920256   containerd-shim
+11140      0           0          59592704    /usr/bin/python
+11177      0           0          111362048   containerd-shim
+112        0           0          0           [kworker/1:1H]
+11204      0           0          59600896    /usr/bin/python
+11223      0           0          61095936    /usr/bin/python
+11272      0           0          189263872   /usr/bin/orchagent
+11308      0           0          58249216    /usr/bin/python
+
 ```
 * Example:
 ```
 Additional examples goes here
 ```
 
-### show system services
-Description goes here
-* Usage: `show system services`
+### show system processes pid <pid>
+Displays detailed information of a specified process.
+* Usage: `show system processes pid <pid>`
 * Example:
 ```
-Example goes here
+sonic# show system processes pid 1
+-----------------------------------------------------------
+Attribute            Value/State
+-----------------------------------------------------------
+Memory Usage        :58761216
+Uptime              :84024
+Start Time          :1563911114000000000
+Name                :/sbin/init
+Args                :None
+Pid                 :1
+Memory Utilization  :0
+Cpu Utilization     :0
+Cpu Usage System    :494
+Cpu Usage User      :443
 ```
 * Example:
 ```
@@ -88,11 +143,32 @@ Additional examples goes here
 ## Show platform status
 
 ### show platform syseeprom
-Description here
+Displays available system eeprom data
 * Usage: `show platform syseeprom`
 * Example:
 ```
-Example goes here
+sonic# show platform syseeprom
+-----------------------------------------------------------
+Attribute            Value/State
+-----------------------------------------------------------
+Serial No           :CN0WHY91282983990060A00
+Openconfig Alarmsequipment Failure :None
+Type                :None
+Oper Status         :openconfig-platform-types:ACTIVE
+Id                  :S6000-ON
+Software Version    :None
+Firmware Version    :None
+Description         :None
+Openconfig Alarmsequipment Mismatch :None
+Empty               :False
+Hardware Version    :A00
+Removable           :False
+Memory              :None
+Name                :System Eeprom
+Mfg Date            :None
+Part No             :0WHY91
+Location            :Slot 1
+Mfg Name            :DELL
 ```
 
 # ACL Configuration and Show
