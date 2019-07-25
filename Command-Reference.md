@@ -271,8 +271,8 @@ sonic(config-ipv4-acl)# seq 1 deny 103 any any
 Success
 ```
 
-* Additional notes:
-### _**Supported protocol numbers:**_
+* Additional notes: <br />
+`Supported protocol numbers:`
   * Internet Control Message Protocol(ICMP) – 1
   * Internet Group Membership Protocol (IGMP) – 2 
   * Transmission Control Protocol (TCP) – 6
