@@ -293,11 +293,9 @@ Ethernet16          -                   up             down           40GB      
 Ethernet20          -                   up             down           40GB           9100
 Ethernet24          -                   up             down           40GB           9100
 ```
-* Additional notes:
-
-### show interface
+### show interface Ethernet {id}
 Display details about a specific interface.
-* Usage: `show interface <interface-id>`
+* Usage: `show interface Ethernet <interface-id>`
 * Example:
 ```
 #show interface Ethernet 44
@@ -319,11 +317,7 @@ Output statistics:
         0 packets, 0 octets
         0 Multicasts, 0 Broadcasts, 0 Unicasts
         0 error, 0 discarded
-
 ```
-* Additional notes:
-** Counters are not supported in the initial release.
-
 ## Interface Configuration Commands
 These commands configure parameters for a given physical interface.
 ### interface
