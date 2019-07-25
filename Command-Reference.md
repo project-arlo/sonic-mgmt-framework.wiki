@@ -349,3 +349,21 @@ Example here
 ```
 
 # LLDP show
+Show the LLDP table.
+* Usage `show lldp table`
+* Example:
+```
+Example TBD
+```
+Show LLDP neighbor(s) information
+* Usage `show lldp neighbors`
+* Example:
+```
+Example TBD
+```
+
+* Usage `show lldp neighbors <if-name>`
+* Example:
+```
+Example TBD
+```
