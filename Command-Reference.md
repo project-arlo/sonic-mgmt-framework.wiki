@@ -299,7 +299,7 @@ sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 ### show interface status
 Show a brief summary of the interfaces
 * Usage: `show interface status`
-* Example:
+* Example: `show interface status`
 ```
 #show interface status
 ------------------------------------------------------------------------------------------
