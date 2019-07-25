@@ -204,10 +204,13 @@ ip access-list ACL2
 
 ### show ip access-group 
 Description goes here
-* Usage: `show ip access-group [ACL-table-name]`
+* Usage: `show ip access-group`
 * Example:
 ```
-Example goes here
+# show ip access-group
+Ingress IP access-list ACL1 on Ethernet0
+Egress IP access-list ACL3 on Ethernet4
+
 ```
 * Example:
 ```
