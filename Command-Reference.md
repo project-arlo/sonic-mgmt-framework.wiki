@@ -318,6 +318,62 @@ Output statistics:
         0 Multicasts, 0 Broadcasts, 0 Unicasts
         0 error, 0 discarded
 ```
+```
+sonic# show interface Ethernet
+
+Ethernet0 is up, line protocol is down
+Hardware is Eth
+Interface index is 0
+IPV4 address is 10.0.0.0/31
+Mode of IPV4 address assignment: MANUAL
+Mode of IPV6 address assignment: not-set
+IP MTU 9100 bytes
+LineSpeed 40GB, Auto-negotiation off
+Input statistics:
+        0 packets, 0 octets
+        0 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+Output statistics:
+        0 packets, 0 octets
+        0 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+
+
+Ethernet4 is up, line protocol is up
+Hardware is Eth
+Interface index is 1
+IPV4 address is 10.0.0.2/31
+Mode of IPV4 address assignment: MANUAL
+Mode of IPV6 address assignment: not-set
+IP MTU 9100 bytes
+LineSpeed 40GB, Auto-negotiation off
+Input statistics:
+        1054 packets, 141640 octets
+        430 Multicasts, 624 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+Output statistics:
+        434 packets, 102267 octets
+        434 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+
+
+Ethernet8 is up, line protocol is down
+Hardware is Eth
+Interface index is 2
+IPV4 address is 10.0.0.4/31
+Mode of IPV4 address assignment: MANUAL
+Mode of IPV6 address assignment: not-set
+IP MTU 9100 bytes
+LineSpeed 40GB, Auto-negotiation off
+Input statistics:
+        0 packets, 0 octets
+        0 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+Output statistics:
+        0 packets, 0 octets
+        0 Multicasts, 0 Broadcasts, 0 Unicasts
+        0 error, 0 discarded
+```
 ## Interface Configuration Commands
 These commands configure parameters for a given physical interface.
 ### interface
