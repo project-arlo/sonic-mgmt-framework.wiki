@@ -246,7 +246,7 @@ Success
 ```
 Configure User Datagram Protocol (UDP) ACL rule
 * Usage: `seq <id> { permit | deny } [ udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> }`
-* example:
+* Example:
 ```
 sonic(config-ipv4-acl)# seq 2 permit udp any any
 Success
@@ -293,6 +293,7 @@ sonic(conf-if-Ethernet4)# ip access-group test5-out1 out
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 ```
+
 # Interface configuration and show
 ## Interface Show Commands
 ### show interface status
