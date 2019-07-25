@@ -288,7 +288,7 @@ Name                Description         Admin          Oper           Speed     
 Ethernet0           -                   up             down           40GB           9100
 Ethernet4           -                   up             up             40GB           9100
 Ethernet8           -                   up             down           40GB           9100
-Ethernet12          -                   up             down           40GB           9100
+Ethernet12          Ethernet12          up             down           40GB           9100
 Ethernet16          -                   up             down           40GB           9100
 Ethernet20          -                   up             down           40GB           9100
 Ethernet24          -                   up             down           40GB           9100
