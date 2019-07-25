@@ -445,10 +445,14 @@ Success
 
 ### mtu
 Configures the Maximum Transmission Unit size of the interface, in bytes.
-* Usage:
-* Example:
+* Usage: `mtu <val> | no mtu`
+* Example: `mtu 2500 | no mtu`
 ```
-Example here
+SONiC(config)# interface Ethernet 4
+SONiC(conf-if-Ethernet4)# mtu 2500
+Success
+SONiC(conf-if-Ethernet4)# no mtu
+Success
 ```
 
 ### description
