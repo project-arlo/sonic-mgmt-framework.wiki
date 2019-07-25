@@ -293,10 +293,12 @@ Ethernet16          -                   up             down           40GB      
 Ethernet20          -                   up             down           40GB           9100
 Ethernet24          -                   up             down           40GB           9100
 ```
+
 ### show interface Ethernet <id>
 Display details about a specific interface.
-* Usage: `show interface Ethernet {id}`
+* Usage: `show interface Ethernet <id>`
 * Example:
+
 ```
 #show interface Ethernet 44
 Ethernet44 is up, line protocol is down
