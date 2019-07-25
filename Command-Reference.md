@@ -293,7 +293,7 @@ Ethernet16          -                   up             down           40GB      
 Ethernet20          -                   up             down           40GB           9100
 Ethernet24          -                   up             down           40GB           9100
 ```
-### show interface Ethernet {id}
+### show interface Ethernet <id>
 Display details about a specific interface.
 * Usage: `show interface Ethernet {id}`
 * Example:
@@ -319,7 +319,7 @@ Output statistics:
         0 error, 0 discarded
 ```
 ```
-sonic# show interface Ethernet
+### show interface Ethernet
 
 Ethernet0 is up, line protocol is down
 Hardware is Eth
@@ -375,7 +375,7 @@ Output statistics:
         0 error, 0 discarded
 ```
 ```
-#show interface counters
+### show interface counters
 sonic# show interface counters
 ------------------------------------------------------------------------------------------------
 Interface      State     RX_OK     RX_ERR    RX_DRP    TX_OK     TX_ERR    TX_DRP
