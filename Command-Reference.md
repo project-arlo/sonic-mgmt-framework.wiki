@@ -231,7 +231,7 @@ Success
 ```
 * Additional notes
 ### ACL rule configuration
-_**Configure Transport Control Protocol (TCP) ACL rule**_
+**Configure Transport Control Protocol (TCP) ACL rule**
 * Usage: `seq <id> { permit | deny } [ tcp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
 * Example:
 ``` 
@@ -248,17 +248,14 @@ Success
 sonic(config-ipv4-acl)# seq 2 permit tcp any any dst-eq 24
 Success
 ```
-_**Configure User Datagram Protocol (UDP) ACL rule**_
+Configure User Datagram Protocol (UDP) ACL rule
 * Usage: `seq <id> { permit | deny } [ udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> }`
 * example:
 ```
 sonic(config-ipv4-acl)# seq 2 permit udp any any
 Success
 ```
-* Additional example:
-```
-```
-_**Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**_
+**Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**
 * Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
 * example:
 ```
@@ -270,9 +267,8 @@ Success
 sonic(config-ipv4-acl)# seq 1 deny 103 any any
 Success
 ```
-
 * Additional notes: <br />
-`Supported protocol numbers:`
+Supported protocol numbers:
   * Internet Control Message Protocol(ICMP) – 1
   * Internet Group Membership Protocol (IGMP) – 2 
   * Transmission Control Protocol (TCP) – 6
@@ -282,7 +278,28 @@ Success
   * Authentication header (AUTH) – 51
   * Protocol Independent Multicast (PIM) – 103
   * Layer Two Tunneling Protocol v.3 (L2TP) – 115
+### ip access-group
+To apply an IPv4 access control list (ACL) to a Layer 3 interface.
+* Usage: `ip access-group access-list-name {in | out}`
+* Example to  apply an IPv4 ACL named ip-acl1 to the Layer 3 Ethernet interface 0
+``` 
+sonic# configure terminal
+sonic(config)# interface Ethernet 0
+sonic(conf-if-Ethernet0)# ip access-group ip-acl1 in
+Success
 
+```
+* Example to apply Egress IPv4 ACL to an interface:
+```
+sonic(config)# interface Ethernet 4
+sonic(conf-if-Ethernet4)# ip access-group test5-out1 out
+Success
+```
+* Example to to remove an IPv4 ACL named ACL2 from Ethernet interface 4
+```
+sonic(config)# interface Ethernet 4
+sonic(conf-if-Ethernet4)# no ip access-group out
+```
 # Interface configuration and show
 ## Interface Show Commands
 ### show interface status
