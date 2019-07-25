@@ -282,15 +282,16 @@ Show a brief summary of the interfaces
 * Example:
 ```
 #show interface status
-----------------------------------------------------------------
-Port            Description     Admin    Oper    Speed    MTU
-----------------------------------------------------------------
-Ethernet4       -               up       down     0       9100
-Ethernet8       Ethernet8       up       up       40G     9100
-Ethernet12      Ethernet12      up       up       40G     9100
-Ethernet16      -               up       down     40g     9100
-Ethernet20      -               down     down     0       9100
-Ethernet24      -               down     up       0       9100
+------------------------------------------------------------------------------------------
+Name                Description         Admin          Oper           Speed          MTU
+------------------------------------------------------------------------------------------
+Ethernet0           -                   up             down           40GB           9100
+Ethernet4           -                   up             up             40GB           9100
+Ethernet8           -                   up             down           40GB           9100
+Ethernet12          -                   up             down           40GB           9100
+Ethernet16          -                   up             down           40GB           9100
+Ethernet20          -                   up             down           40GB           9100
+Ethernet24          -                   up             down           40GB           9100
 ```
 * Additional notes:
 
