@@ -231,8 +231,8 @@ Success
 ```
 * Additional notes
 ### ACL rule configuration
-Configure an ACL rule
-* Usage: `seq <id> { permit | deny } [ tcp | udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
+Configure Transport Control Protocol (TCP) ACL rule
+* Usage: `seq <id> { permit | deny } [ tcp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
 * Example:
 ``` 
 sonic# configure terminal
@@ -248,6 +248,29 @@ Success
 sonic(config-ipv4-acl)# seq 2 permit tcp any any dst-eq 24
 Success
 ```
+Configure User Datagram Protocol (UDP) ACL rule
+* Usage: `seq <id> { permit | deny } [ udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> }`
+* example:
+```
+sonic(config-ipv4-acl)# seq 2 permit udp any any
+Success
+```
+* Additional example:
+```
+```
+Configure Internet Control Message Protocol (ICMP) ACL rule
+* Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}'
+* example:
+```
+sonic(config-ipv4-acl)# seq 1 permit icmp 3.3.3.3/24 5.5.5.5/24 dscp 10
+Success
+```
+* Additional example:
+```
+sonic(config-ipv4-acl)# seq 1 deny 103 any any
+Success
+```
+
 * Additional notes:
 
 
