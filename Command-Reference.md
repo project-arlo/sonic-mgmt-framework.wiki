@@ -343,6 +343,9 @@ Output statistics:
         0 error, 0 discarded
 ```
 ### show interface Ethernet
+Display details about all physical interfaces.
+* Usage: `show interface Ethernet`
+* Example: `show interface Ethernet`
 ```
 #show interface Ethernet
 
@@ -400,6 +403,9 @@ Output statistics:
         0 error, 0 discarded
 ```
 ### show interface counters
+Display port-statistics of all physical interfaces.
+* Usage: `show interface counters`
+* Example: `show interface counters`
 ```
 #show interface counters
 ------------------------------------------------------------------------------------------------
