@@ -469,18 +469,26 @@ Success
 
 ### ip address
 Configures the IPv4 address of the interface
-* Usage:
-* Example:
+* Usage: `ip address <ip-address with mask> | no ip-address <ip-address>
+* Example: `ip address 2.2.2.2/24 | no ip address 2.2.2.2
 ```
-Example here
+SONiC(config)# interface Ethernet 4
+SONiC(conf-if-Ethernet4)# ip address 2.2.2.2/24
+Success
+SONiC(conf-if-Ethernet4)# no ip address 2.2.2.2
+Success
 ```
 
 ### ipv6 address
 Configures the IPv6 address of the interface
-* Usage:
-* Example:
+* Usage: `ipv6 address <ipv6-address with mask> | no ipv6 address<ipv6-address>` 
+* Example: `ipv6 address a::e/64 | no ipv6 address a::e`
 ```
-Example here
+SONiC(config)# interface Ethernet 4
+SONiC(conf-if-Ethernet4)# ipv6 address a::e/64
+Success
+SONiC(conf-if-Ethernet4)# no ipv6 address a::e
+Success
 ```
 
 # LLDP show
