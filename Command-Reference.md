@@ -434,10 +434,11 @@ SONiC(config)# interface Ethernet 4
 ### shutdown
 This commands activates or deactivates an interface
 * Usage: `[no] shutdown`
-* Example:
+* Example: `shutdown | no shutdown`
 ```
-SONiC(config)# interface Ethernet4
-SONiC(config-if)# no shutdown
+SONiC(config)# interface Ethernet 4
+SONiC(conf-if-Ethernet4)# no shutdown
+Success
 ```
 
 ### mtu
