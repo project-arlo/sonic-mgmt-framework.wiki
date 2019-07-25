@@ -313,12 +313,10 @@ Ethernet16          -                   up             down           40GB      
 Ethernet20          -                   up             down           40GB           9100
 Ethernet24          -                   up             down           40GB           9100
 ```
-
 ### show interface Ethernet <id>
 Display details about a specific interface.
 * Usage: `show interface Ethernet <id>`
 * Example: `show interface Ethernet 44`
-
 ```
 #show interface Ethernet 44
 Ethernet44 is up, line protocol is down
@@ -469,8 +467,8 @@ Success
 
 ### ip address
 Configures the IPv4 address of the interface
-* Usage: `ip address <ip-address with mask> | no ip-address <ip-address>
-* Example: `ip address 2.2.2.2/24 | no ip address 2.2.2.2
+* Usage: `ip address <ip-address with mask> | no ip-address <ip-address>`
+* Example: `ip address 2.2.2.2/24 | no ip address 2.2.2.2`
 ```
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# ip address 2.2.2.2/24
@@ -481,7 +479,7 @@ Success
 
 ### ipv6 address
 Configures the IPv6 address of the interface
-* Usage: `ipv6 address <ipv6-address with mask> | no ipv6 address<ipv6-address>` 
+* Usage: `ipv6 address <ipv6-address with mask> | no ipv6 address <ipv6-address>` 
 * Example: `ipv6 address a::e/64 | no ipv6 address a::e`
 ```
 SONiC(config)# interface Ethernet 4
