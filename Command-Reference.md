@@ -296,7 +296,7 @@ sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 
 # Interface configuration and show
 ## Interface Show Commands
-## Note : Auto-neg config/un-config is not supported
+### Note : Auto-neg config/un-config is not supported
 ### show interface status
 Show a brief summary of the interfaces
 * Usage: `show interface status`
