@@ -457,10 +457,14 @@ Success
 
 ### description
 Provides a text-based description of the interface
-* Usage:
-* Example:
+* Usage: `description <string> | no description`
+* Example: `description sonic | no description`
 ```
-Example here
+SONiC(config)# interface Ethernet 4
+SONiC(conf-if-Ethernet4)# description sonic
+Success
+SONiC(conf-if-Ethernet4)# no description
+Success
 ```
 
 ### ip address
