@@ -177,7 +177,7 @@ This section explains the various show commands and configuration commands avail
 ### show ip access-lists
 Displays list of inbound/outbound ACL tables. If a table-name is given, 
 * Usage: `show ip access-lists [ACL-table-name]`
-* Example:
+* Example to displaysall ACLs:
 ```
 # show ip access-lists
 ip access-list ACL1
@@ -193,17 +193,16 @@ ip access-list ACL3
      1 permit tcp 0.0.0.0/0 0.0.0.0/0 eq 24
 
 ```
-* Example:
+* Example to display a specific IPv4 ACL:
 ```
 # show ip access-lists ACL2
 ip access-list ACL2
      1 permit tcp 12.1.1.1/32 eq 101 22.1.1.1/32 eq 201 dscp 1
      2 permit tcp 12.1.1.2/32 eq 102 22.1.1.2/32 eq 202 dscp 2
 ```
-* Additional notes:
 
 ### show ip access-group 
-Description goes here
+Displays IP access-group information
 * Usage: `show ip access-group`
 * Example:
 ```
@@ -212,8 +211,6 @@ Ingress IP access-list ACL1 on Ethernet0
 Egress IP access-list ACL3 on Ethernet4
 
 ```
-* Additional notes:
-
 ## ACL Configuration Commands
 ### ip access-list 
 Configure an access-list table
@@ -225,7 +222,7 @@ sonic(config)#
 sonic(config)# ip access-list ACL4
 Success
 ```
-* Additional notes
+
 ### ACL rule configuration
 **Configure Transport Control Protocol (TCP) ACL rule**
 * Usage: `seq <id> { permit | deny } [ tcp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
@@ -253,7 +250,7 @@ Success
 ```
 **Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**
 * Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
-* example:
+* Example:
 ```
 sonic(config-ipv4-acl)# seq 1 permit icmp 3.3.3.3/24 5.5.5.5/24 dscp 10
 Success
@@ -273,6 +270,7 @@ Success
   * Authentication header (AUTH) – 51
   * Protocol Independent Multicast (PIM) – 103
   * Layer Two Tunneling Protocol v.3 (L2TP) – 115
+
 ### ACL rule deletion
 To remove access list rule
 * Usage: `no seq <id>`
