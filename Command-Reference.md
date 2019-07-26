@@ -177,7 +177,7 @@ This section explains the various show commands and configuration commands avail
 ### show ip access-lists
 Displays list of inbound/outbound ACL tables. If a table-name is given, 
 * Usage: `show ip access-lists [ACL-table-name]`
-* Example to displaysall ACLs:
+* Example to display all ACLs:
 ```
 # show ip access-lists
 ip access-list ACL1
@@ -280,7 +280,7 @@ sonic(config-ipv4-acl)# no seq 1
 Success
 ```
 ### ACL Table deletion
-To remove access list rule
+To remove access list
 * Usage: `no ip access-list [ACL-table-name]`
 * Example:
 ``` 
@@ -305,7 +305,6 @@ sonic(conf-if-Ethernet4)# ip access-group test5-out1 out
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 ```
-* Additional notes: 
 
 # Interface configuration and show
 ## Interface Show Commands
