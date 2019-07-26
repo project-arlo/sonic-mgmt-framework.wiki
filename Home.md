@@ -1,3 +1,5 @@
+![Arlo the Armadillo](https://vignette.wikia.nocookie.net/sonic/images/7/79/Arlothearmadillo.png)
+
 The SONiC Management Framework provides mechanisms for configuring and operating the various functions of a SONiC switch. It also provides developers with a straightforward way to add new features.
 
 The Management Framework supports an industry-standard style command line interface (CLI), as well as object-based administration via a REST interface and Google Network Management Interface (gNMI). 
