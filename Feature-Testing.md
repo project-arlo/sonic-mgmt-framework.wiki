@@ -116,16 +116,17 @@ Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️  or ❌  | testcase notes |
-|`` | Configure ACL rule | ✔️  or ❌  | testcase notes |
-|`show ip access-lists` | Displays all ACLs | ✔️  or ❌  | testcase notes |
-|`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  or ❌  | testcase notes |
-|`command` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️  or ❌  | testcase notes |
-|`command` | Apply Egress IPv4 access control list (ACL) to an interface | ✔️  or ❌  | testcase notes |
-|`command` | Remove Egress IPv4 access control list (ACL) from an interface | ✔️  or ❌  | testcase notes |
-|`command` | Remove Igress IPv4 access control list (ACL) from an interface| ✔️  or ❌  | testcase notes |
-|`command` | Delete ACL rule | ✔️  or ❌  | testcase notes |
-|`command` | Delete ACL table  | ✔️  or ❌  | testcase notes |
+|`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️   | testcase notes |
+|`seq <id> { permit | deny } [ tcp ] [ src-prefix | any]\\ { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> \\} { dscp <value> } { fin | syn | rst | psh | ack | urg }\\` | Configure ACL rule | ✔️  or ❌  | testcase notes |
+|`show ip access-lists` | Displays all ACLs | ✔️  | testcase notes |
+|`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | testcase notes |
+|` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ | testcase notes |
+|`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ✔️  or ❌  | testcase notes |
+|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ✔️  or ❌  | testcase notes |
+|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ✔️  or ❌  | testcase notes |
+|`no seq <id>` | Delete ACL rule | ✔️ | testcase notes |
+|`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | testcase notes |
+
 ### YANG object testing
 Date tested: 2019/07/23
 
