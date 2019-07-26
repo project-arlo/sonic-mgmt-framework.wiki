@@ -126,7 +126,7 @@ Date tested: 2019/07/23
 |`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Fails |
 |`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Fails, issue #43 |
 |`no seq <id>` | Delete ACL rule | ✔️ | testcase notes |
-|`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | CVL failure  |
+|`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | CVL failure, issue #50 |
 
 ### YANG object testing
 Date tested: 2019/07/23
@@ -135,10 +135,13 @@ REST paths tested using the Swagger UI
 
 gNMI paths tested using gnmi-client CLI utility
 
-| Object | Attribute | REST Result | gNMI Result | Notes |
-|:---|:---|:---|:---|:---|
-| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
-| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| Object | Attribute | Operation | REST Result | gNMI Result | Notes |
+|:---|:---|:---|:---|:---|:---|
+| openconfig-acl:acl|  | get all  | ✔️ | ✔️ | testcase notes |
+| openconfig-acl:acl/acl-sets | name,type | get specific ACL | ✔️ | ✔️ | testcase notes |
+| openconfig-acl:acl |  | Configure ACL rules | ✔️ | ✔️ | |
+| openconfig-acl:acl| | delete all | ✔️ | ✔️  | testcase notes |
+| openconfig-acl:acl | name,type | delete specific ACL | ❌ |  ❌  | issue #50 | 
 
 ## openconfig-lldp
 
@@ -147,8 +150,8 @@ Date tested:
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`command` | commandDescription | ✔️  or ❌  | testcase notes |
-|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+|`acl` | commandDescription | ✔️  or ❌  | testcase notes |
+|`acl` | commandDescription | ✔️  or ❌  | testcase notes |
 
 ### YANG object testing
 Date tested: 
