@@ -3,16 +3,17 @@ This is a list of supported YANG objects that are currently supported.
 # [openconfig-system.yang](https://github.com/openconfig/public/blob/master/release/models/system/openconfig-system.yang)
 Model for managing system-wide services and functions on network devices.
 ## Supported operations and container paths
-* GET system/state
-* GET system/memory
-* GET system/cpus
-* GET system/processes
+* GET /openconfig-system:system/state
+* GET /openconfig-system:system/memory
+* GET /openconfig-system:system/cpus
+* GET /openconfig-system:system/processes
 
 # [openconfig-platform.yang](https://github.com/openconfig/public/blob/master/release/models/platform/openconfig-platform.yang)
 Model for representing a system component inventory, which can include hardware or software elements arranged in an arbitrary structure.
 ## Supported operations and container paths
-* GET components/component
-** Note: Define what exactly is the supported component, like eeprom or something
+* GET /openconfig-platform:components/component
+
+Note: Currently it supports only system board eeprom, to get system eeprom need to use "System Eeprom" as a key for the components key attribute. Bulk get request gets only system eeprom info.
 
 # [openconfig-interfaces.yang](https://github.com/openconfig/public/blob/master/release/models/interfaces/openconfig-interfaces.yang)
 Model for managing network interfaces and subinterfaces.
