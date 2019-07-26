@@ -94,8 +94,20 @@ Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`command` | commandDescription | ✔️  or ❌  | testcase notes |
-|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+|`show interface status` | Status of all interfaces | ✔️ | - |
+|`show interface counters` | Port-Statistics of all interfaces | ✔️ | - |
+|`show interface Ethernet` | Description of all interfaces | ✔️ | - |
+|`show interface Ethernet <id>` | Description of a specific interface | ✔️ | - |
+|`description <string>` | Configure description for an interface | ✔️ | - |
+|`no description` | Remove description | ✔️ | - |
+|`shutdown` | Shuts down an interface | ✔️ | - |
+|`no shutdown` | Configures admin-status as UP for an interface | ✔️ | - |
+|`mtu <val>` | Configures MTU for an interface | ✔️ | - |
+|`no mtu` | Resets MTU to 9100 for an interface | ✔️ | - |
+|`ip address <ip-address with mask>` | Configures IPv4 address for an interface | ✔️ | - |
+|`no ip address` | Removes IPv4 address for an interface | ✔️ | - |
+|`ipv6 address` | Configures IPv6 address for an interface | ✔️ | - |
+|`no ipv6 address` | Removes IPv6 address for an interface | ✔️ | - |
 
 ### YANG object testing
 Date tested: 2019/07/23
