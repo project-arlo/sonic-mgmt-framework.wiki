@@ -122,10 +122,10 @@ Date tested: 2019/07/23
 |`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | |
 |` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ |  |
 |`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ❌  | Config not seen in hardware |
-|`show ip access-group` | Show IP access-group information | ✔️  | |
-|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Fails |
-|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Fails, issue #43 |
-|`no seq <id>` | Delete ACL rule | ✔️ | testcase notes |
+|`show ip access-group` | Show IP access-group information | ✔️  | shows both ingress and egress config|
+|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Change  not reflected hardware|
+|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Change not reflected in hardware |
+|`no seq <id>` | Delete ACL rule | ✔️ |  |
 |`no ip access-list [ACL-table-name]` | Delete ACL table  | ✔️  | |
 
 ### YANG object testing
