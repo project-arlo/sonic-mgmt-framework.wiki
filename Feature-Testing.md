@@ -117,13 +117,13 @@ Date tested: 2019/07/23
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
 |`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️   | testcase notes |
-|`seq <id> \{ permit | deny \} \[ tcp \] \[ src-prefix \|\ any\]` | ✔️  or ❌  | testcase notes |
+|`seq <id> \{ permit \|\ deny \} \[ tcp \] \[ src-prefix \|\ any\]` | ✔️ | testcase notes |
 |`show ip access-lists` | Displays all ACLs | ✔️  | testcase notes |
 |`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | testcase notes |
-|` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ | testcase notes |
-|`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ✔️  or ❌  | testcase notes |
-|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ✔️  or ❌  | testcase notes |
-|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ✔️  or ❌  | testcase notes |
+|` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ | Config not seen in hardware |
+|`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ❌  | testcase notes |
+|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | testcase notes |
+|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | testcase notes |
 |`no seq <id>` | Delete ACL rule | ✔️ | testcase notes |
 |`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | testcase notes |
 
