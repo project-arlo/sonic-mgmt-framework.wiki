@@ -504,6 +504,8 @@ Success
 
 # LLDP show
 Show the LLDP table.
+
+**Note: Sonic only supports 1 neighbor per interface.**
 * Usage `show lldp table`
 * Example:
 ```
