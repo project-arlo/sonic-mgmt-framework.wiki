@@ -118,8 +118,13 @@ gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
-| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
-| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-interfaces:interfaces | Get Request | ✔️ | ❌ | GNMI not tested |
+| /openconfig-interfaces:interfaces/interface={name} | Get Request | ✔️ | ❌ | GNMI not tested |
+| /openconfig-interfaces:interfaces/interface={name}/config/description | description | ✔️ | ❌ | GNMI not tested|
+| /openconfig-interfaces:interfaces/interface={name}/config/enabled | enabled | ✔️ | ❌ | GNMI not tested | 
+| /openconfig-interfaces:interfaces/interface={name}/config/mtu| mtu| ✔️ | ❌ | GNMI not tested |
+| /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}| ip| ✔️ | ❌ | GNMI not tested | 
+| /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}| ip| ✔️ | ❌ | GNMI not tested |
 
 ## openconfig-acl
 
