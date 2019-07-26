@@ -117,7 +117,7 @@ Date tested: 2019/07/23
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
 |`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️   | testcase notes |
-|`seq <id> { permit | deny } [ tcp ] [ src-prefix | any]\\ { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> \\} { dscp <value> } { fin | syn | rst | psh | ack | urg }\\` | Configure ACL rule | ✔️  or ❌  | testcase notes |
+|`seq <id> \{ permit | deny \} \[ tcp \] \[ src-prefix | any\] | ✔️  or ❌  | testcase notes |
 |`show ip access-lists` | Displays all ACLs | ✔️  | testcase notes |
 |`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | testcase notes |
 |` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ | testcase notes |
