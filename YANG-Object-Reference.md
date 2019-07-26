@@ -3,9 +3,7 @@ This is a list of supported YANG objects that are currently supported.
 # [openconfig-system.yang](https://github.com/openconfig/public/blob/master/release/models/system/openconfig-system.yang)
 Model for managing system-wide services and functions on network devices.
 ## Supported operations and container paths
-* GET system/config
 * GET system/state
-* GET system/clock
 * GET system/memory
 * GET system/cpus
 * GET system/processes
