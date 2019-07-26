@@ -480,7 +480,7 @@ Success
 
 ### ip address
 Configures the IPv4 address of the interface
-* Usage: `ip address <ip-address with mask> | no ip-address <ip-address>`
+* Usage: `ip address <ip-address with mask> | no ip address <ip-address>`
 * Example: `ip address 2.2.2.2/24 | no ip address 2.2.2.2`
 ```
 SONiC(config)# interface Ethernet 4
