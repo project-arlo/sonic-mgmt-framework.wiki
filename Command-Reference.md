@@ -217,7 +217,7 @@ Egress IP access-list ACL3 on Ethernet4
 ## ACL Configuration Commands
 ### ip access-list 
 Configure an access-list table
-* Usage: Creating IPv4 ACL table
+* Usage: `ip access-list [ACL-table-name]`
 * Example:
 ```
 sonic# configure terminal
@@ -244,14 +244,14 @@ Success
 sonic(config-ipv4-acl)# seq 2 permit tcp any any dst-eq 24
 Success
 ```
-Configure User Datagram Protocol (UDP) ACL rule
+**Configure User Datagram Protocol (UDP) ACL rule**
 * Usage: `seq <id> { permit | deny } [ udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> }`
 * Example:
 ```
 sonic(config-ipv4-acl)# seq 2 permit udp any any
 Success
 ```
-Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule
+**Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**
 * Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
 * example:
 ```
@@ -263,8 +263,7 @@ Success
 sonic(config-ipv4-acl)# seq 1 deny 103 any any
 Success
 ```
-* Additional notes: <br />
-Supported protocol numbers:
+* Supported protocol numbers:
   * Internet Control Message Protocol(ICMP) – 1
   * Internet Group Membership Protocol (IGMP) – 2 
   * Transmission Control Protocol (TCP) – 6
@@ -274,6 +273,21 @@ Supported protocol numbers:
   * Authentication header (AUTH) – 51
   * Protocol Independent Multicast (PIM) – 103
   * Layer Two Tunneling Protocol v.3 (L2TP) – 115
+### ACL rule deletion
+To remove access list rule
+* Usage: `no seq <id>`
+* Example:
+``` 
+sonic(config-ipv4-acl)# no seq 1
+Success
+```
+### ACL Table deletion
+To remove access list rule
+* Usage: `no ip access-list [ACL-table-name]`
+* Example:
+``` 
+sonic(config)# no ip access-list test-acl1
+```
 ### ip access-group
 To apply an IPv4 access control list (ACL) to a Layer 3 interface.
 * Usage: `ip access-group access-list-name {in | out}`
@@ -288,11 +302,12 @@ sonic(conf-if-Ethernet0)# ip access-group ip-acl1 in
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# ip access-group test5-out1 out
 ```
-* Example to to remove an IPv4 ACL named ACL2 from Ethernet interface 4:
+* Example to remove an IPv4 ACL named ACL2 from Ethernet interface 4:
 ```
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 ```
+* Additional notes: 
 
 # Interface configuration and show
 ## Interface Show Commands
