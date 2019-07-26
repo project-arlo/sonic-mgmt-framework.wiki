@@ -139,9 +139,10 @@ gNMI paths tested using gnmi-client CLI utility
 |:---|:---|:---|:---|:---|:---|
 | openconfig-acl:acl|  | get all  | ✔️ | ✔️ | testcase notes |
 | openconfig-acl:acl/acl-sets | name,type | get specific ACL | ✔️ | ✔️ | testcase notes |
-| openconfig-acl:acl |  | Configure ACL rules | ✔️ | ✔️ | |
+| openconfig-acl:acl |  | configure ACL rules | ✔️ | ✔️ | |
 | openconfig-acl:acl| | delete all | ✔️ | ✔️  | testcase notes |
 | openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ✔️ | | 
+
 
 ## openconfig-lldp
 
@@ -150,8 +151,8 @@ Date tested:
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`acl` | commandDescription | ✔️  or ❌  | testcase notes |
-|`acl` | commandDescription | ✔️  or ❌  | testcase notes |
+|`command` | commandDescription | ✔️  or ❌  | testcase notes |
+|`comand` | commandDescription | ✔️  or ❌  | testcase notes |
 
 ### YANG object testing
 Date tested: 
