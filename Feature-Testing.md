@@ -126,7 +126,7 @@ Date tested: 2019/07/23
 |`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Fails |
 |`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Fails, issue #43 |
 |`no seq <id>` | Delete ACL rule | ✔️ | testcase notes |
-|`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | CVL failure, issue #50 |
+|`no ip access-list [ACL-table-name]` | Delete ACL table  | ✔️  | |
 
 ### YANG object testing
 Date tested: 2019/07/23
@@ -141,7 +141,7 @@ gNMI paths tested using gnmi-client CLI utility
 | openconfig-acl:acl/acl-sets | name,type | get specific ACL | ✔️ | ✔️ | testcase notes |
 | openconfig-acl:acl |  | Configure ACL rules | ✔️ | ✔️ | |
 | openconfig-acl:acl| | delete all | ✔️ | ✔️  | testcase notes |
-| openconfig-acl:acl | name,type | delete specific ACL | ❌ |  ❌  | issue #50 | 
+| openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ✔️ | issue #50 | 
 
 ## openconfig-lldp
 
