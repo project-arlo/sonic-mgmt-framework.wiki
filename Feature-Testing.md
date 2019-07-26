@@ -116,16 +116,17 @@ Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️   | testcase notes |
-|`seq <id> { permit \| deny } [ tcp ] [ src-prefix \| any] { src-eq <src-port> } [ dst-prefix \| any ] { dst-eq <dst-port> } { dscp <value> }` | Configures IPv4 ACL rule | ✔️ | testcase notes |
-|`show ip access-lists` | Displays all ACLs | ✔️  | testcase notes |
-|`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | testcase notes |
+|`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️   |  |
+|`seq <id> { permit \| deny } [ tcp ] [ src-prefix \| any] { src-eq <src-port> } [ dst-prefix \| any ] { dst-eq <dst-port> } { dscp <value> }` | Configures IPv4 ACL rule | ✔️ | |
+|`show ip access-lists` | Displays all ACLs | ✔️  |  |
+|`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | |
 |` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ |  |
 |`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ❌  | Config not seen in hardware |
-|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | testcase notes |
-|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Ingress rule not removed from hardware |
+|`show ip access-group` | Show IP access-group information | ✔️  | |
+|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Fails |
+|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Fails, issue #43 |
 |`no seq <id>` | Delete ACL rule | ✔️ | testcase notes |
-|`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | testcase notes |
+|`no ip access-list [ACL-table-name]` | Delete ACL table  | ❌  | CVL failure  |
 
 ### YANG object testing
 Date tested: 2019/07/23
