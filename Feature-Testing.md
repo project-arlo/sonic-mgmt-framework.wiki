@@ -141,7 +141,7 @@ gNMI paths tested using gnmi-client CLI utility
 | openconfig-acl:acl/acl-sets | name,type | get specific ACL | ✔️ | ✔️ | testcase notes |
 | openconfig-acl:acl |  | Configure ACL rules | ✔️ | ✔️ | |
 | openconfig-acl:acl| | delete all | ✔️ | ✔️  | testcase notes |
-| openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ✔️ | issue #50 | 
+| openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ✔️ | | 
 
 ## openconfig-lldp
 
