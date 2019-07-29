@@ -188,7 +188,26 @@ gNMI paths tested using gnmi-client CLI utility
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
 | /openconfig-lldp:lldp/interfaces | GET request | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | id | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | system-name | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | system-description | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | chassis-id | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | chassis-id-type | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | port-description | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | port-id | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | port-id-type | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | management-address | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | capability | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
 | /openconfig-lldp:lldp/interfaces/interface={name} | GET request | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
-
+| /openconfig-lldp:lldp/interfaces/interface={name} | id | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | system-name | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | system-description | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | chassis-id | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | chassis-id-type | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | port-description | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | port-id | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | port-id-type | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | management-address | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | capability | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
 
 
