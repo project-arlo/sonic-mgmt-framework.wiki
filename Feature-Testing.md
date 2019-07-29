@@ -163,25 +163,32 @@ gNMI paths tested using gnmi-client CLI utility
 
 ## openconfig-lldp
 
+**Note:** SONiC does not support multiple LLDP neighbors on a single interface
+
 ### Tested CLI commands:
 Date tested: 
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`command` | commandDescription | ✔️  or ❌  | testcase notes |
-|`comand` | commandDescription | ✔️  or ❌  | testcase notes |
+|`show lldp table` | Show a table of LLDP neighbors | ✔️  or ❌  | testcase notes |
+|`show lldp neighbors` | Show LLDP information on all interfaces | ✔️  or ❌  | testcase notes |
+|`show lldp neighbors <ifname>` | Show LLDP information on a specific interfaces | ✔️  or ❌  | testcase notes |
 
 ### YANG object testing
 Date tested: 
 
-REST paths tested using the Swagger UI
+REST paths tested using the Swagger UI:
+```
+/openconfig-lldp:lldp/interfaces
+/openconfig-lldp:lldp/interfaces/interface={name}
+```
 
 gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
-| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
-| object-path | attributeName | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces | GET request | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
+| /openconfig-lldp:lldp/interfaces/interface={name} | GET request | ✔️ or ❌ | ✔️  or ❌  | testcase notes |
 
 
 
