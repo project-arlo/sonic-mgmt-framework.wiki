@@ -122,8 +122,9 @@ gNMI paths tested using gnmi-client CLI utility
 | /openconfig-interfaces:interfaces/interface={name} | Get Request | ✔️ | ✔️ |  |
 | /openconfig-interfaces:interfaces/interface={name}/config/ |  | ✔️ | ✔️ | |
 | /openconfig-interfaces:interfaces/interface={name}/state/ | | ✔️ | ✔️ | |
-| /openconfig-interfaces:interfaces/interface={name}/config/enabled | enabled | ✔️ | ❌ | Not supported get type | 
-| /openconfig-interfaces:interfaces/interface={name}/config/mtu| mtu| ❌ | ❌ | Not supported get type |
+| /openconfig-interfaces:interfaces/interface={name}/config/enabled | enabled | ❌ | ❌ | Not supported get type | 
+| /openconfig-interfaces:interfaces/interface={name}/config/mtu| Get request for mtu | ❌ | ❌ | Not supported get type |
+| /openconfig-interfaces:interfaces/interface={name}/config/mtu| Set request| ❌ | ❌ | Not tested|
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}| ip| ✔️ | ❌ | Not supported get type | 
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}| ip| ✔️ | ❌ | Not supported get type |
 
@@ -139,7 +140,7 @@ Date tested: 2019/07/23
 |`show ip access-lists` | Displays all ACLs | ✔️  |  |
 |`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | |
 |` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ |  |
-|`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ❌  | Config not seen in hardware |
+|`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ✔️ | |
 |`show ip access-group` | Show IP access-group information | ✔️  | shows both ingress and egress config|
 |`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Change  not reflected hardware|
 |`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Change not reflected in hardware |
