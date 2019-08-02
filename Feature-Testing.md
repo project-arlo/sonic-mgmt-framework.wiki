@@ -177,7 +177,7 @@ Date tested:
 |`show lldp neighbors <ifname>` | Show LLDP information on a specific interfaces | ✔️ | testcase notes |
 
 ### YANG object testing
-Date tested: 
+Date tested: 8/1/2019
 
 REST paths tested using the Swagger UI:
 ```
