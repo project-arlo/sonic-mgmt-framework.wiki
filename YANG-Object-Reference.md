@@ -25,9 +25,9 @@ Model for managing network interfaces and subinterfaces.
 # [openconfig-acl.yang](https://github.com/openconfig/public/blob/master/release/models/acl/openconfig-acl.yang)
 Defines configuration and operational state data for network access control lists
 ## Supported operations and container paths
-* path1
-* path2
-* etc.
+* GET /openconfig-acl:acl
+* GET /openconfig-acl:acl/acl-sets
+* SET /openconfig-acl:acl
 
 # [openconfig-lldp.yang](https://github.com/openconfig/public/blob/master/release/models/lldp/openconfig-lldp.yang)
 Defines configuration and operational state data for the LLDP protocol.
