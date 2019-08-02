@@ -168,7 +168,7 @@ gNMI paths tested using gnmi-client CLI utility
 **Note:** SONiC does not support multiple LLDP neighbors on a single interface
 
 ### Tested CLI commands:
-Date tested: 
+Date tested: 8/1/2019
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
