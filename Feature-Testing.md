@@ -172,9 +172,9 @@ Date tested:
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`show lldp table` | Show a table of LLDP neighbors | ✔️  or ❌  | testcase notes |
-|`show lldp neighbors` | Show LLDP information on all interfaces | ✔️  or ❌  | testcase notes |
-|`show lldp neighbors <ifname>` | Show LLDP information on a specific interfaces | ✔️  or ❌  | testcase notes |
+|`show lldp table` | Show a table of LLDP neighbors | ✔️ | testcase notes |
+|`show lldp neighbors` | Show LLDP information on all interfaces | ✔️ | testcase notes |
+|`show lldp neighbors <ifname>` | Show LLDP information on a specific interfaces | ✔️ | testcase notes |
 
 ### YANG object testing
 Date tested: 
