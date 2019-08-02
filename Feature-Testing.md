@@ -124,7 +124,7 @@ gNMI paths tested using gnmi-client CLI utility
 | /openconfig-interfaces:interfaces/interface={name}/state/ | | ✔️ | ✔️ | |
 | /openconfig-interfaces:interfaces/interface={name}/config/enabled | enabled | ❌ | ❌ | Not supported get type | 
 | /openconfig-interfaces:interfaces/interface={name}/config/mtu| Get request for mtu | ❌ | ❌ | Not supported get type |
-| /openconfig-interfaces:interfaces/interface={name}/config/mtu| Set request| ✔️ | ❌ | Not tested|
+| /openconfig-interfaces:interfaces/interface={name}/config/mtu| Set request| ✔️ | ✔️ | Not tested|
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}| ip| ✔️ | ❌ | Not supported get type | 
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}| ip| ✔️ | ❌ | Not supported get type |
 
