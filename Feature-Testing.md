@@ -142,8 +142,8 @@ Date tested: 2019/07/23
 |` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ |  |
 |`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ✔️ | |
 |`show ip access-group` | Show IP access-group information | ✔️  | shows both ingress and egress config|
-|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Change  not reflected hardware|
-|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Change not reflected in hardware |
+|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Change  not reflected hardware, https://github.com/project-arlo/sonic-mgmt-framework/issues/44|
+|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Change not reflected in hardware, https://github.com/project-arlo/sonic-mgmt-framework/issues/43 |
 |`no seq <id>` | Delete ACL rule | ✔️ |  |
 |`no ip access-list [ACL-table-name]` | Delete ACL table  | ✔️  | |
 
@@ -159,8 +159,9 @@ gNMI paths tested using gnmi-client CLI utility
 | openconfig-acl:acl|  | get all  | ✔️ | ✔️ | testcase notes |
 | openconfig-acl:acl/acl-sets | name,type | get specific ACL | ✔️ | ✔️ | testcase notes |
 | openconfig-acl:acl |  | configure ACL rules | ✔️ | ✔️ | |
-| openconfig-acl:acl| | delete all | ✔️ | ✔️  | testcase notes |
-| openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ✔️ | | 
+| openconfig-acl:acl| | delete all | ✔️ | ❌  | https://github.com/project-arlo/sonic-mgmt-framework/issues/57 |
+| openconfig-acl:acl| | delete table | ✔️ | ❌   | https://github.com/project-arlo/sonic-mgmt-framework/issues/57|
+| openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ❌ | https://github.com/project-arlo/sonic-mgmt-framework/issues/57| 
 
 
 ## openconfig-lldp
