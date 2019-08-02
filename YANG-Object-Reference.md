@@ -26,7 +26,9 @@ Model for managing network interfaces and subinterfaces.
 Defines configuration and operational state data for network access control lists
 ## Supported operations and container paths
 * GET /openconfig-acl:acl
-* GET /openconfig-acl:acl/acl-sets
+* GET /openconfig-acl:acl/acl-sets/acl-set={name},{type}
+* DELETE /openconfig-acl:acl/acl-sets/acl-set={name},{type}/acl-entries/acl-entry={sequence-id}
+* DELETE /openconfig-acl:acl/acl-sets/acl-set={name},{type}
 * SET /openconfig-acl:acl/acl-sets/acl-set={name},{type}/acl-entries/acl-entry 
 
 # [openconfig-lldp.yang](https://github.com/openconfig/public/blob/master/release/models/lldp/openconfig-lldp.yang)
