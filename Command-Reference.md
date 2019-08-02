@@ -509,17 +509,83 @@ Show the LLDP table.
 * Usage `show lldp table`
 * Example:
 ```
-Example TBD
+sonic# show lldp table
+------------------------------------------------------------------------------------------------------
+LocalPort           RemoteDevice        RemotePortID        Capability           RemotePortDescr
+-------------------------------------------------------------------------------------------------------
+Ethernet0           OS10                ethernet1/1/1:1     BOR                 ethernet1/1/1:1
+eth0                swtor-b2lab2-1409   ethernet1/1/9       BOR                 ethernet1/1/9
 ```
 Show LLDP neighbor(s) information
 * Usage `show lldp neighbors`
 * Example:
 ```
-Example TBD
+sonic# show lldp neighbor
+-----------------------------------------------------------
+LLDP Neighbors
+-----------------------------------------------------------
+Interface:   Ethernet0,via: LLDP
+  Chassis:
+    ChassisID:    34:17:eb:2c:d7:00
+    SysName:      OS10
+    SysDescr:     Dell EMC Networking OS10 Enterprise.
+                  Copyright (c) 1999-2019 by Dell Inc. All Rights Reserved.
+                  System Description: OS10 Enterprise.
+                  OS Version: 10.4.9999EX.
+                  System Type: Z9100-ON
+    TTL:          237
+    Capability:   MAC_BRIDGE, ON
+    Capability:   REPEATER, ON
+    Capability:   ROUTER, ON
+  Port
+    PortID:       ethernet1/1/1:1
+    PortDescr:    ethernet1/1/1:1
+-----------------------------------------------------------
+Interface:   eth0,via: LLDP
+  Chassis:
+    ChassisID:    e4:f0:04:fe:64:e1
+    SysName:      swtor-b2lab2-1409
+    SysDescr:     Dell EMC Networking OS10-Enterprise.
+                  Copyright (c) 1999-2019 by Dell Inc. All Rights Reserved.
+                  System Description: OS10 Enterprise.
+                  OS Version: 10.4.3.1.
+                  System Type: S4148T-ON
+    TTL:          240
+    Capability:   MAC_BRIDGE, ON
+    Capability:   REPEATER, ON
+    Capability:   ROUTER, ON
+  Port
+    PortID:       ethernet1/1/9
+    PortDescr:    ethernet1/1/9
+-----------------------------------------------------------
+
+sonic#
 ```
 
 * Usage `show lldp neighbors <if-name>`
 * Example:
 ```
-Example TBD
+sonic# show lldp neighbor Ethernet0
+-----------------------------------------------------------
+LLDP Neighbors
+-----------------------------------------------------------
+Interface:   Ethernet0,via: LLDP
+  Chassis:
+    ChassisID:    34:17:eb:2c:d7:00
+    SysName:      OS10
+    SysDescr:     Dell EMC Networking OS10 Enterprise.
+                  Copyright (c) 1999-2019 by Dell Inc. All Rights Reserved.
+                  System Description: OS10 Enterprise.
+                  OS Version: 10.4.9999EX.
+                  System Type: Z9100-ON
+    TTL:          247
+    Capability:   MAC_BRIDGE, ON
+    Capability:   REPEATER, ON
+    Capability:   ROUTER, ON
+  Port
+    PortID:       ethernet1/1/1:1
+    PortDescr:    ethernet1/1/1:1
+-----------------------------------------------------------
+
+sonic#
 ```
