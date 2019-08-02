@@ -27,7 +27,7 @@ Defines configuration and operational state data for network access control list
 ## Supported operations and container paths
 * GET /openconfig-acl:acl
 * GET /openconfig-acl:acl/acl-sets
-* SET /openconfig-acl:acl
+* SET /openconfig-acl:acl/acl-sets/acl-set={name},{type}/acl-entries/acl-entry 
 
 # [openconfig-lldp.yang](https://github.com/openconfig/public/blob/master/release/models/lldp/openconfig-lldp.yang)
 Defines configuration and operational state data for the LLDP protocol.
