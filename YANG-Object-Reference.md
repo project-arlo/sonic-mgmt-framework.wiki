@@ -32,6 +32,5 @@ Defines configuration and operational state data for network access control list
 # [openconfig-lldp.yang](https://github.com/openconfig/public/blob/master/release/models/lldp/openconfig-lldp.yang)
 Defines configuration and operational state data for the LLDP protocol.
 ## Supported operations and container paths
-* GET path1
-* path2
-* etc.
+* GET /openconfig-lldp:lldp/interfaces
+* GET /openconfig-lldp:lldp/interfaces/interface={name}
