@@ -14,10 +14,10 @@ SONiC may also be configured and administered via a REST API and a gRPC network 
 
 # Basic Configuration and Show
 
-#### `show system status`
+### show system status
 This section explains sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
 
-#### `show system`
+### show system
 Displays system details like host name, current time, and boot time.
 * Usage: `show system`
 * Example:
@@ -36,8 +36,8 @@ Domain Name         :None
 ```
 Additional examples goes here
 ```
-### `show system memory`
-Display memory usage and availability information
+### show system memory
+Displays memory usage and availability information
 * Usage: `show system memory`
 * Example:
 ```
@@ -54,7 +54,7 @@ Additional examples goes here
 ```
 
 ### show system cpu
-Displays CPU usage details per core and consolidated CPU usage
+Displays CPU usage details per core and consolidated CPU usage.
 * Usage: `show system cpu`
 * Example:
 ```
@@ -143,7 +143,7 @@ Additional examples goes here
 ## Show platform status
 
 ### show platform syseeprom
-Displays available system eeprom data
+Displays available system EEPROM data.
 * Usage: `show platform syseeprom`
 * Example:
 ```
