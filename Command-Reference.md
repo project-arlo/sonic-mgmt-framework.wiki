@@ -1,10 +1,10 @@
 Contents
 =================
 * [Introduction](#introduction)
-* [Basic configuration and show commands](#basic-configuration-and-show)
-* [ACL configuration and show commands](#acl-configuration-and-show)
-* [Interface configuration and show commands](#interface-configuration-and-show)
-* [LLDP show commands](#lldp-show)
+* [Basic configuration and show commands](#basic-configuration-and-show-commands)
+* [ACL configuration and show commands](#acl-configuration-and-show-commands)
+* [Interface configuration and show commands](#interface-configuration-and-show-commands)
+* [LLDP show commands](#lldp-show-commands)
 
 # Introduction
 The CLI provides an industry-standard way of configuring various functions of the switch. This page provides a list of supported commands, with a general description of the command, its arguments, and caveats.
