@@ -1,6 +1,5 @@
-This page documents the feature testing done so far in Project Arlo features. The intention is just to describe the coverage of manual test cases that have been run so far, not necessarily to thoroughly document and provide evidence.
+This information describes the testing completed in the Project Arlo features. The intention is to describe the coverage of manual test cases that have been run so far, not necessarily to thoroughly document and provide evidence.
 
-# Table of Contents:
 * [OpenConfig Models](#openconfig-models)
     * [openconfig-platform](#openconfig-platform)
     * [openconfig-system](#openconfig-system)
@@ -8,12 +7,12 @@ This page documents the feature testing done so far in Project Arlo features. Th
     * [openconfig-acl](#openconfig-acl)
     * [openconfig-lldp](#openconfig-lldp)
 
-# OpenConfig Models
+# OpenConfig models
 This section covers feature testing for the OpenConfig models supported in Project Arlo.
 
 ## openconfig-platform
 
-### Tested CLI commands:
+### Tested CLI commands
 Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
@@ -47,7 +46,7 @@ gNMI paths tested using gnmi-client CLI utility
 
 ## openconfig-system
 
-### Tested CLI commands:
+### Tested CLI commands
 Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
@@ -89,7 +88,7 @@ gNMI paths tested using gnmi-client CLI utility
 
 ## openconfig-interface
 
-### Tested CLI commands:
+### Tested CLI commands
 Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
@@ -131,7 +130,7 @@ gNMI paths tested using gnmi-client CLI utility
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}| set request for ipv6| ✔️ | ✔️ |  |
 ## openconfig-acl
 
-### Tested CLI commands:
+### Tested CLI commands
 Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
@@ -167,9 +166,9 @@ gNMI paths tested using gnmi-client CLI utility
 
 ## openconfig-lldp
 
-**Note:** SONiC does not support multiple LLDP neighbors on a single interface
+> **Note**: SONiC does not support multiple LLDP neighbors on a single interface.
 
-### Tested CLI commands:
+### Tested CLI commands
 Date tested: 8/1/2019
 
 | Command   | Description   | Result   | Notes |
