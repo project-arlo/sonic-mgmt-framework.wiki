@@ -145,7 +145,7 @@ Mfg Name            :DELL
 ```
 
 # ACL configuration and show
-This section explains the various show commands and configuration commands available for users.
+This section explains the various show commands and configuration commands available.
 
 ## ACL show commands
 
