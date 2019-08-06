@@ -8,15 +8,15 @@ The Management Framework supports an industry-standard style command line interf
 In the initial "Arlo" release, the Management Framework supports the following features:
 - Platform
 - System
-- Physical Interfaces
-- Access Control Lists (ACLs)
-- Link Layer Discovery Protocol (LLDP)
+- Physical interfaces
+- Access control lists (ACLs)
+- Link layer discovery protocol (LLDP)
 
-## Command Reference
-The [Command Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/Command-Reference) contains a comprehensive list of supported CLI commands.
+## Command reference
+The [Command reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/Command-Reference) contains a comprehensive list of supported CLI commands.
 
-## Object Reference
-The [Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference) contains the list of supported YANG objects. Currently, the set of objects being supported are from the [OpenConfig project](https://github.com/openconfig/). 
+## Object reference
+The [Object reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference) contains the list of supported YANG objects. The current set of objects supported are from the [OpenConfig project](https://github.com/openconfig/). 
 
-## Feature Testing
-The [Feature Testing](https://github.com/project-arlo/sonic-mgmt-framework/wiki/Feature-Testing) page contains general descriptions of the testing performed on the various features supported in the Arlo release.
+## Feature testing
+The [Feature testing](https://github.com/project-arlo/sonic-mgmt-framework/wiki/Feature-Testing) contains general descriptions of the testing performed on the various features supported in the Arlo release.
