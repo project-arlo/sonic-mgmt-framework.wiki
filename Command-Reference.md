@@ -12,15 +12,14 @@ The CLI provides an industry-standard way of configuring various functions of th
 ## REST/gNMI
 SONiC may also be configured and administered via a REST API and a gRPC network management interface (gNMI) using YANG data models. Supported data models are explained in the [YANG Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference).
 
-# Basic Configuration and Show
+# Basic configuration and show commands
 
 ### show system status
 This section explains sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
 
 ### show system
-Displays system details like host name, current time, and boot time.
-* Usage: `show system`
-* Example:
+Displays host name, current time, boot time, and other system details.
+
 ```
 sonic# show system
 -----------------------------------------------------------
