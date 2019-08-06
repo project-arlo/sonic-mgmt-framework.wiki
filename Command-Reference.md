@@ -163,9 +163,10 @@ ip access-list ACL2
      2 permit tcp 12.1.1.2/32 eq 102 22.1.1.2/32 eq 202 dscp 2
 ip access-list ACL3
      1 permit tcp 0.0.0.0/0 0.0.0.0/0 eq 24
-
 ```
+
 #### Display specific IPv4 ACL
+
 ```
 # show ip access-lists ACL2
 ip access-list ACL2
@@ -180,8 +181,8 @@ ip access-list ACL2
 # show ip access-group
 Ingress IP access-list ACL1 on Ethernet0
 Egress IP access-list ACL3 on Ethernet4
-
 ```
+
 ## ACL configuration commands
 
 ### ip access-list
@@ -204,7 +205,6 @@ sonic(config)# ip access-list ACL4
 Success
 sonic(config-ipv4-acl)# seq 1 permit tcp 4.4.4.4/24 5.5.5.5/24 fin ack dst-eq 100
 Success
-
 ```
 
 ```
@@ -540,7 +540,8 @@ Interface:   eth0,via: LLDP
 
 sonic#
 ```
-`show lldp neighbors <if-name>`
+
+#### show lldp neighbors <if-name>
 
 ```
 sonic# show lldp neighbor Ethernet0
