@@ -119,8 +119,7 @@ Cpu Usage User      :443
 
 ### show platform syseeprom
 Displays available system EEPROM data.
-* Usage: `show platform syseeprom`
-* Example:
+
 ```
 sonic# show platform syseeprom
 -----------------------------------------------------------
@@ -146,13 +145,13 @@ Location            :Slot 1
 Mfg Name            :DELL
 ```
 
-# ACL Configuration and Show
+# ACL configuration and show
 This section explains the various show commands and configuration commands available for users.
-## ACL Show Commands
-### show ip access-lists
-Displays list of inbound/outbound ACL tables. If a table-name is given, 
-* Usage: `show ip access-lists [ACL-table-name]`
-* Example to display all ACLs:
+## ACL show commands
+
+### show ip access-lists [ACL-table-name]
+Displays a list of inbound/outbound ACL tables. 
+
 ```
 # show ip access-lists
 ip access-list ACL1
@@ -168,7 +167,7 @@ ip access-list ACL3
      1 permit tcp 0.0.0.0/0 0.0.0.0/0 eq 24
 
 ```
-* Example to display a specific IPv4 ACL:
+#### Display specific IPv4 ACL
 ```
 # show ip access-lists ACL2
 ip access-list ACL2
@@ -177,23 +176,21 @@ ip access-list ACL2
 ```
 
 ### show ip access-group 
-Displays IP access-group information
-* Usage: `show ip access-group`
-* Example:
+Displays IP access-group information.
+
 ```
 # show ip access-group
 Ingress IP access-list ACL1 on Ethernet0
 Egress IP access-list ACL3 on Ethernet4
 
 ```
-## ACL Configuration Commands
-### ip access-list 
-Configure an access-list table
-* Usage: `ip access-list [ACL-table-name]`
-* Example:
+## ACL configuration commands
+
+### ip access-list [ACL-table-name]
+Configure an access-list table.
+
 ```
-sonic# configure terminal
-sonic(config)#
+sonic# config t
 sonic(config)# ip access-list ACL4
 Success
 ```
