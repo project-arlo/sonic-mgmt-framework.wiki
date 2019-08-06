@@ -1,5 +1,3 @@
-Table of Contents
-=================
 * [Introduction](#introduction)
 * [Basic configuration and show](#basic-configuration-and-show)
 * [ACL configuration and show](#acl-configuration-and-show)
