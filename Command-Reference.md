@@ -1,10 +1,10 @@
 Contents
 =================
 * [Introduction](#introduction)
-* [Basic configuration and show commands](#basic-configuration-and-show-commands)
-* [ACL configuration and show commands](#acl-configuration-and-show-commands)
-* [Interface configuration and show commands](#interface-configuration-and-show-commands)
-* [LLDP show commands](#lldp-show-commands)
+* [Basic configuration and show](#basic-configuration-and-show)
+* [ACL configuration and show](#acl-configuration-and-show)
+* [Interface configuration and show](#interface-configuration-and-show)
+* [LLDP show](#lldp-show)
 
 # Introduction
 The CLI provides an industry-standard way of configuring various functions of the switch. This page provides a list of supported commands, with a general description of the command, its arguments, and caveats.
@@ -12,7 +12,7 @@ The CLI provides an industry-standard way of configuring various functions of th
 ## REST/gNMI
 SONiC may also be configured and administered via a REST API and a gRPC network management interface (gNMI) using YANG data models. Supported data models are explained in the [YANG Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference).
 
-# Basic configuration and show commands
+# Basic configuration and show
 
 ### show system status
 This section explains sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
