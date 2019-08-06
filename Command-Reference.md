@@ -494,7 +494,7 @@ LocalPort           RemoteDevice        RemotePortID        Capability          
 Ethernet0           OS10                ethernet1/1/1:1     BOR                 ethernet1/1/1:1
 eth0                swtor-b2lab2-1409   ethernet1/1/9       BOR                 ethernet1/1/9
 ```
-## Show LLDP neighbor information
+## show LLDP neighbor
 
 `show lldp neighbors` — Displays LLDP neighbor information.
 
