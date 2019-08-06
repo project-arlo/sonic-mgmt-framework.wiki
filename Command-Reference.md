@@ -57,7 +57,6 @@ CPU-1                17                   17                   62
 CPU-2                17                   16                   63
 CPU-3                17                   16                   62
 CPU-4                17                   17                   61
-
 ```
 
 ### show system processes
