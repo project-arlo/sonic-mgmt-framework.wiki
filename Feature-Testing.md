@@ -19,14 +19,12 @@ Date tested: 2019/07/23
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
 | `show platform`   | Displays platform information about components like PSU, fans, and temperature sensors  | ✔️   |  |
-| `show platform syseeprom`  | Displays system eeprom information  | ✔️    |    |
+| `show platform syseeprom`  | Displays system EEPROM information  | ✔️    |    |
 
 ### YANG object testing
-Date tested: 2019/07/23
-
-REST paths tested using the Swagger UI
-
-gNMI paths tested using gnmi-client CLI utility
+* Date tested: 2019/07/23
+* REST paths tested using the Swagger UI
+* gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
@@ -44,7 +42,6 @@ gNMI paths tested using gnmi-client CLI utility
 | components/component | mfgname | ✔️ | | |
 | components/component | software version | ✔️ | | |
 
-
 ## openconfig-system
 
 ### Tested CLI commands
@@ -52,18 +49,17 @@ Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-| `show system`   | Show system info hostname, currenttime, boottime  | ✔️   |  |
-| `show system memory`  | Show total/used memory info  | ✔️    |    |
-| `show system cpu`  | Show CPU usage (user/kernel/idle) percentages | ✔️    |    |
-| `show system processes`  | Show all processes running in the host system  | ✔️    |    |
-| `show system processes pid <pid>`  | Show specific process information  | ✔️    |    |
+| `show system`   | Displays system info including hostname, currenttime, boottime  | ✔️   |  |
+| `show system memory`  | Displays total/used memory info  | ✔️    |    |
+| `show system cpu`  | Displays CPU usage (user/kernel/idle) percentages | ✔️    |    |
+| `show system processes`  | Displays all processes running in the host system  | ✔️    |    |
+| `show system processes pid <pid>`  | Displays specific process information  | ✔️    |    |
 
 ### YANG object testing
-Date tested: 2019/07/23
 
-REST paths tested using the Swagger UI
-
-gNMI paths tested using gnmi-client CLI utility
+* Date tested: 2019/07/23
+* REST paths tested using the Swagger UI
+* gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
@@ -94,12 +90,12 @@ Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`show interface status` | Status of all interfaces | ✔️ | - |
-|`show interface counters` | Port-Statistics of all interfaces | ✔️ | - |
-|`show interface Ethernet` | Description of all interfaces | ✔️ | - |
-|`show interface Ethernet <id>` | Description of a specific interface | ✔️ | - |
-|`description <string>` | Configure description for an interface | ✔️ | - |
-|`no description` | Remove description | ✔️ | - |
+|`show interface status` | Displays status of all interfaces | ✔️ | - |
+|`show interface counters` | Displays port statistics of all interfaces | ✔️ | - |
+|`show interface Ethernet` | Displays escription of all interfaces | ✔️ | - |
+|`show interface Ethernet <id>` | Displays escription of a specific interface | ✔️ | - |
+|`description <string>` | Configures description for an interface | ✔️ | - |
+|`no description` | Removes description | ✔️ | - |
 |`shutdown` | Shuts down an interface | ✔️ | - |
 |`no shutdown` | Configures admin-status as UP for an interface | ✔️ | - |
 |`mtu <val>` | Configures MTU for an interface | ✔️ | - |
@@ -110,11 +106,10 @@ Date tested: 2019/07/23
 |`no ipv6 address` | Removes IPv6 address for an interface | ✔️ | - |
 
 ### YANG object testing
-Date tested: 2019/07/23
 
-REST paths tested using the Swagger UI
-
-gNMI paths tested using gnmi-client CLI utility
+# Date tested: 2019/07/23
+# REST paths tested using the Swagger UI
+# gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
@@ -139,21 +134,20 @@ Date tested: 2019/07/23
 |`ip access-list [ACL-table-name]` | Configures an IPv4 ACL  | ✔️   |  |
 |`seq <id> { permit \| deny } [ tcp ] [ src-prefix \| any] { src-eq <src-port> } [ dst-prefix \| any ] { dst-eq <dst-port> } { dscp <value> }` | Configures IPv4 ACL rule | ✔️ | |
 |`show ip access-lists` | Displays all ACLs | ✔️  |  |
-|`show ip access-lists [ACL-table-name]` | Shows a specific IPv4 ACL | ✔️  | |
-|` ip access-group [ACL-table-name] in` | Apply Ingress IPv4 access control list (ACL) to an interface | ✔️ |  |
-|`ip access-group [ACL-table-name] out` | Apply Egress IPv4 access control list (ACL) to an interface | ✔️ | |
-|`show ip access-group` | Show IP access-group information | ✔️  | shows both ingress and egress config|
-|`no ip access-group [ACL-table-name] out` | Remove Egress IPv4 access control list (ACL) from an interface | ❌  | Change  not reflected hardware, https://github.com/project-arlo/sonic-mgmt-framework/issues/44|
-|`no ip access-group [ACL-table-name] in` | Remove Igress IPv4 access control list (ACL) from an interface| ❌  | Change not reflected in hardware, https://github.com/project-arlo/sonic-mgmt-framework/issues/43 |
+|`show ip access-lists [ACL-table-name]` | Displays a specific IPv4 ACL | ✔️  | |
+|` ip access-group [ACL-table-name] in` | Applies ingress IPv4 access control list (ACL) to an interface | ✔️ |  |
+|`ip access-group [ACL-table-name] out` | Applies egress IPv4 access control list (ACL) to an interface | ✔️ | |
+|`show ip access-group` | Displays IP access-group information | ✔️  | shows both ingress and egress config|
+|`no ip access-group [ACL-table-name] out` | Removes egress IPv4 access control list (ACL) from an interface | ❌  | Change  not reflected hardware, https://github.com/project-arlo/sonic-mgmt-framework/issues/44|
+|`no ip access-group [ACL-table-name] in` | Removes ingress IPv4 access control list (ACL) from an interface| ❌  | Change not reflected in hardware, https://github.com/project-arlo/sonic-mgmt-framework/issues/43 |
 |`no seq <id>` | Delete ACL rule | ✔️ |  |
-|`no ip access-list [ACL-table-name]` | Delete ACL table  | ✔️  | |
+|`no ip access-list [ACL-table-name]` | Deletes ACL table  | ✔️  | |
 
 ### YANG object testing
-Date tested: 2019/07/23
 
-REST paths tested using the Swagger UI
-
-gNMI paths tested using gnmi-client CLI utility
+* Date tested: 2019/07/23
+* REST paths tested using the Swagger UI
+* gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | Operation | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|:---|
@@ -164,7 +158,6 @@ gNMI paths tested using gnmi-client CLI utility
 | openconfig-acl:acl| | delete table | ✔️ | ❌   | https://github.com/project-arlo/sonic-mgmt-framework/issues/57|
 | openconfig-acl:acl | name,type | delete specific ACL rule  | ✔️ |  ❌ | https://github.com/project-arlo/sonic-mgmt-framework/issues/57| 
 
-
 ## openconfig-lldp
 
 > **Note**: SONiC does not support multiple LLDP neighbors on a single interface.
@@ -174,14 +167,15 @@ Date tested: 8/1/2019
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
-|`show lldp table` | Show a table of LLDP neighbors | ✔️ | testcase notes |
-|`show lldp neighbors` | Show LLDP information on all interfaces | ✔️ | testcase notes |
-|`show lldp neighbors <ifname>` | Show LLDP information on a specific interfaces | ✔️ | testcase notes |
+|`show lldp table` | Displays a table of LLDP neighbors | ✔️ | testcase notes |
+|`show lldp neighbors` | Displays LLDP information on all interfaces | ✔️ | testcase notes |
+|`show lldp neighbors <ifname>` | Displays LLDP information on a specific interfaces | ✔️ | testcase notes |
 
 ### YANG object testing
-Date tested: 8/1/2019
 
-REST paths tested using the Swagger UI:
+* Date tested: 8/1/2019
+* REST paths tested using the Swagger UI
+
 ```
 /openconfig-lldp:lldp/interfaces
 /openconfig-lldp:lldp/interfaces/interface={name}
