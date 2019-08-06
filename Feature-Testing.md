@@ -91,8 +91,8 @@ This section covers feature testing for the OpenConfig models supported in Proje
 |:---|:---|:---|:---|
 |`show interface status` | Displays status of all interfaces | ✔️ | - |
 |`show interface counters` | Displays port statistics of all interfaces | ✔️ | - |
-|`show interface Ethernet` | Displays escription of all interfaces | ✔️ | - |
-|`show interface Ethernet <id>` | Displays escription of a specific interface | ✔️ | - |
+|`show interface Ethernet` | Displays description of all interfaces | ✔️ | - |
+|`show interface Ethernet <id>` | Displays description of a specific interface | ✔️ | - |
 |`description <string>` | Configures description for an interface | ✔️ | - |
 |`no description` | Removes description | ✔️ | - |
 |`shutdown` | Shuts down an interface | ✔️ | - |
