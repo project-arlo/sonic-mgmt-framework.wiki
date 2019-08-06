@@ -31,14 +31,10 @@ Current Datetime    :2019-07-24 18:34:43+00:00
 Domain Name         :None
 
 ```
-* Example:
-```
-Additional examples goes here
-```
+
 ### show system memory
-Displays memory usage and availability information
-* Usage: `show system memory`
-* Example:
+Displays memory usage and availability information.
+
 ```
 sonic# show system memory
 -----------------------------------------------------------
@@ -47,15 +43,10 @@ Attribute            Value/State
 Used                :1304976
 Total               :8162872
 ```
-* Example:
-```
-Additional examples goes here
-```
 
 ### show system cpu
 Displays CPU usage details per core and consolidated CPU usage.
-* Usage: `show system cpu`
-* Example:
+
 ```
 sonic# show system cpu
 ----------------------------------------------------------------------
@@ -68,15 +59,10 @@ CPU-3                17                   16                   62
 CPU-4                17                   17                   61
 
 ```
-* Example:
-```
-Additional examples goes here
-```
 
 ### show system processes
 Displays brief information about all the processes running in the host system.
-* Usage: `show system processes`
-* Example:
+
 ```
 sonic# show system processes
 --------------------------------------------------------------------------
@@ -108,16 +94,9 @@ PID       %CPU      %MEMORY   MEM-USAGE(Bytes)      NAME
 11272      0           0          189263872   /usr/bin/orchagent
 11308      0           0          58249216    /usr/bin/python
 
-```
-* Example:
-```
-Additional examples goes here
-```
-
 ### show system processes pid <pid>
 Displays detailed information of a specified process.
-* Usage: `show system processes pid <pid>`
-* Example:
+
 ```
 sonic# show system processes pid 1
 -----------------------------------------------------------
