@@ -17,7 +17,7 @@ SONiC may also be configured and administered via a REST API and a gRPC network 
 ## `show system status`
 This section explains sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
 
-### `show system`
+##### `show system`
 Displays system details like host name, current time, and boot time.
 * Usage: `show system`
 * Example:
