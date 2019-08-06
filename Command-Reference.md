@@ -93,6 +93,7 @@ PID       %CPU      %MEMORY   MEM-USAGE(Bytes)      NAME
 11223      0           0          61095936    /usr/bin/python
 11272      0           0          189263872   /usr/bin/orchagent
 11308      0           0          58249216    /usr/bin/python
+```
 
 ### show system processes pid <pid>
 Displays detailed information of a specified process.
@@ -112,10 +113,6 @@ Memory Utilization  :0
 Cpu Utilization     :0
 Cpu Usage System    :494
 Cpu Usage User      :443
-```
-* Example:
-```
-Additional examples goes here
 ```
 
 ## Show platform status
