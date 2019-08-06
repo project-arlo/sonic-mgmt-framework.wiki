@@ -541,7 +541,8 @@ Interface:   eth0,via: LLDP
 sonic#
 ```
 
-### show lldp neighbors <if-name>
+## show lldp neighbors <if-name>
+`show lldp neighbors <if-name>` — Displays LLDP neighbor information including interface.
 
 ```
 sonic# show lldp neighbor Ethernet0
