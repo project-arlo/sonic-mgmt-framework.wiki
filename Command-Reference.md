@@ -18,7 +18,7 @@ SONiC may also be configured and administered via a REST API and a gRPC network 
 This section explains sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
 
 ### show system
-Displays host name, current time, boot time, and other system details.
+`show system` — Displays host name, current time, boot time, and other system details.
 
 ```
 sonic# show system
@@ -33,7 +33,7 @@ Domain Name         :None
 ```
 
 ### show system memory
-Displays memory usage and availability information.
+`show system memory` — Displays memory usage and availability information.
 
 ```
 sonic# show system memory
@@ -45,7 +45,7 @@ Total               :8162872
 ```
 
 ### show system cpu
-Displays CPU usage details per core and consolidated CPU usage.
+`show system cpu` — Displays CPU usage details per core and consolidated CPU usage.
 
 ```
 sonic# show system cpu
@@ -61,7 +61,7 @@ CPU-4                17                   17                   61
 ```
 
 ### show system processes
-Displays brief information about all the processes running in the host system.
+`show system processes` — Displays brief information about all the processes running in the host system.
 
 ```
 sonic# show system processes
@@ -95,8 +95,8 @@ PID       %CPU      %MEMORY   MEM-USAGE(Bytes)      NAME
 11308      0           0          58249216    /usr/bin/python
 ```
 
-### show system processes pid <pid>
-Displays detailed information of a specified process.
+### show system processes pid
+`show system processes pid <pid>` — Displays detailed information of a specified process.
 
 ```
 sonic# show system processes pid 1
