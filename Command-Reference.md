@@ -118,7 +118,7 @@ Cpu Usage User      :443
 ## Show platform status
 
 ### show platform syseeprom
-Displays available system EEPROM data.
+`show platform syseeprom` — Displays available system EEPROM data.
 
 ```
 sonic# show platform syseeprom
@@ -147,10 +147,11 @@ Mfg Name            :DELL
 
 # ACL configuration and show
 This section explains the various show commands and configuration commands available for users.
+
 ## ACL show commands
 
-### show ip access-lists [ACL-table-name]
-Displays a list of inbound/outbound ACL tables. 
+### show ip access-lists
+`show ip access-lists [ACL-table-name]` — Displays a list of inbound/outbound ACL tables. 
 
 ```
 # show ip access-lists
@@ -176,7 +177,7 @@ ip access-list ACL2
 ```
 
 ### show ip access-group 
-Displays IP access-group information.
+`show ip access-group` — Displays IP access-group information.
 
 ```
 # show ip access-group
@@ -186,105 +187,113 @@ Egress IP access-list ACL3 on Ethernet4
 ```
 ## ACL configuration commands
 
-### ip access-list [ACL-table-name]
-Configure an access-list table.
+### ip access-list
+`ip access-list [ACL-table-name]` — Configure an access-list table.
 
 ```
 sonic# config t
 sonic(config)# ip access-list ACL4
 Success
 ```
-
 ### ACL rule configuration
-**Configure Transport Control Protocol (TCP) ACL rule**
-* Usage: `seq <id> { permit | deny } [ tcp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
-* Example:
+
+#### Configure transport control protocol (TCP) ACL rule
+
+`seq <id> { permit | deny } [ tcp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> } { fin | syn | rst | psh | ack | urg }`
+
 ``` 
-sonic# configure terminal
-sonic(config)#
+sonic# config t
 sonic(config)# ip access-list ACL4
 Success
 sonic(config-ipv4-acl)# seq 1 permit tcp 4.4.4.4/24 5.5.5.5/24 fin ack dst-eq 100
 Success
 
 ```
-* Additional example:
+
 ```
 sonic(config-ipv4-acl)# seq 2 permit tcp any any dst-eq 24
 Success
 ```
-**Configure User Datagram Protocol (UDP) ACL rule**
-* Usage: `seq <id> { permit | deny } [ udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> }`
-* Example:
+
+#### Configure user datagram protocol (UDP) ACL rule
+
+`seq <id> { permit | deny } [ udp ] [ src-prefix | any] { src-eq <src-port> } [ dst-prefix | any ] { dst-eq <dst-port> } { dscp <value> }`
+
 ```
 sonic(config-ipv4-acl)# seq 2 permit udp any any
 Success
 ```
-**Configure Internet Control Message Protocol (ICMP) or Protocol Number ACL rule**
-* Usage: `seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
-* Example:
+
+#### Configure Internet control message protocol (ICMP) or protocol number ACL rule
+
+`seq <id> [permit | deny] [icmp | protocol-number] [src-prefix | any] {dscp <value>}`
+
 ```
 sonic(config-ipv4-acl)# seq 1 permit icmp 3.3.3.3/24 5.5.5.5/24 dscp 10
 Success
 ```
-* Additional example:
+
 ```
 sonic(config-ipv4-acl)# seq 1 deny 103 any any
 Success
 ```
-* Supported protocol numbers:
-  * Internet Control Message Protocol(ICMP) – 1
-  * Internet Group Membership Protocol (IGMP) – 2 
-  * Transmission Control Protocol (TCP) – 6
-  * User Datagram Protocol (UDP) – 17
-  * Resource Reservation Protocol (RSVP) – 46
-  * Generic Routing Encapsulation (GRE) – 47
+
+Supported protocol numbers:
+  * Internet control message protocol (ICMP) – 1
+  * Internet group membership protocol (IGMP) – 2 
+  * Transmission control protocol (TCP) – 6
+  * User datagram protocol (UDP) – 17
+  * Resource reservation protocol (RSVP) – 46
+  * Generic routing encapsulation (GRE) – 47
   * Authentication header (AUTH) – 51
-  * Protocol Independent Multicast (PIM) – 103
-  * Layer Two Tunneling Protocol v.3 (L2TP) – 115
+  * Protocol independent multicast (PIM) – 103
+  * Layer two tunneling protocol v.3 (L2TP) – 115
 
 ### ACL rule deletion
-To remove access list rule
-* Usage: `no seq <id>`
-* Example:
+
+`no seq <id>` — Remove access-list rule.
+
 ``` 
 sonic(config-ipv4-acl)# no seq 1
 Success
 ```
-### ACL Table deletion
-To remove access list
-* Usage: `no ip access-list [ACL-table-name]`
-* Example:
+### ACL table deletion
+
+`no ip access-list [ACL-table-name]` — Remove access-list.
+
 ``` 
 sonic(config)# no ip access-list test-acl1
 ```
 ### ip access-group
-To apply an IPv4 access control list (ACL) to a Layer 3 interface.
-* Usage: `ip access-group access-list-name {in | out}`
-* Example to  apply an IPv4 ACL named ip-acl1 to the Layer 3 Ethernet interface 0
+
+`ip access-group access-list-name {in | out}` — Apply an IPv4 ACL to a Layer 3 interface.
+
+#### Apply an IPv4 ACL named ip-acl1 to the Layer 3 Ethernet interface 0
 ``` 
-sonic# configure terminal
+sonic# config t
 sonic(config)# interface Ethernet 0
 sonic(conf-if-Ethernet0)# ip access-group ip-acl1 in
 ```
-* Example to apply Egress IPv4 ACL to an Ethernet interface 4:
+#### Apply Egress IPv4 ACL to an Ethernet interface 4
 ```
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# ip access-group test5-out1 out
 ```
-* Example to remove an IPv4 ACL named ACL2 from Ethernet interface 4:
+#### Remove an IPv4 ACL named ACL2 from Ethernet interface 4
 ```
 sonic(config)# interface Ethernet 4
 sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 ```
-
 # Interface configuration and show
-## Interface Show Commands
-### Note : Auto-neg config/un-config is not supported
+
+## Interface show commands
+
+> **Note**: Auto-neg config/un-config is not supported.
+
 ### show interface status
-Show a brief summary of the interfaces
-* Usage: `show interface status`
-* Example: `show interface status`
+
+`show interface status` — Displays a brief summary of the interfaces.
+
 ```
 #show interface status
 ------------------------------------------------------------------------------------------
@@ -298,10 +307,10 @@ Ethernet16          -                   up             down           40GB      
 Ethernet20          -                   up             down           40GB           9100
 Ethernet24          -                   up             down           40GB           9100
 ```
-### show interface Ethernet {id}
-Display details about a specific interface.
-* Usage: `show interface Ethernet <id>`
-* Example: `show interface Ethernet 44`
+### show interface Ethernet
+
+`show interface Ethernet <id>` — Displays details about a specific interface.
+
 ```
 #show interface Ethernet 44
 Ethernet44 is up, line protocol is down
@@ -324,9 +333,9 @@ Output statistics:
         0 error, 0 discarded
 ```
 ### show interface Ethernet
-Display details about all physical interfaces.
-* Usage: `show interface Ethernet`
-* Example: `show interface Ethernet`
+
+`show interface Ethernet` — Displays details about all physical interfaces.
+
 ```
 #show interface Ethernet
 
@@ -384,9 +393,9 @@ Output statistics:
         0 error, 0 discarded
 ```
 ### show interface counters
-Display port-statistics of all physical interfaces.
-* Usage: `show interface counters`
-* Example: `show interface counters`
+
+`show interface counters` — Displays port statistics of all physical interfaces.
+
 ```
 #show interface counters
 ------------------------------------------------------------------------------------------------
@@ -404,20 +413,20 @@ Ethernet32     U         431       0         0         438       0         0
 Ethernet36     D         0         0         0         0         0         0
 Ethernet40     D         0         0         0         0         0         0
 ````
-## Interface Configuration Commands
+## Interface configuration commands
 These commands configure parameters for a given physical interface.
+
 ### interface Ethernet
-This command specifies the interface to be configured and puts you into the INTERFACE configuration mode
-* Usage: `interface Ethernet <id>`
-* Example: `interface Ethernet 4`
+
+`interface Ethernet <id>` — Specifies the interface to be configured and places you in INTERFACE mode.
+
 ```
 SONiC(config)# interface Ethernet 4
 ```
 
 ### shutdown
-This commands activates or deactivates an interface
-* Usage: `[no] shutdown`
-* Example: `shutdown | no shutdown`
+
+`shutdown | no shutdown` — Activates or deactivates an interface.
 ```
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# no shutdown
@@ -427,9 +436,9 @@ Success
 ```
 
 ### mtu
-Configures the Maximum Transmission Unit size of the interface, in bytes.
-* Usage: `mtu <val> | no mtu`
-* Example: `mtu 2500 | no mtu`
+
+`mtu <val> | no mtu` — Configures the maximum transmission unit (MTU) size of the interface in bytes.
+
 ```
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# mtu 2500
@@ -439,9 +448,9 @@ Success
 ```
 
 ### description
-Provides a text-based description of the interface
-* Usage: `description <string> | no description`
-* Example: `description sonic | no description`
+
+`description <string> | no description` — Provides a text-based description of an interface.
+
 ```
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# description sonic
@@ -451,9 +460,9 @@ Success
 ```
 
 ### ip address
-Configures the IPv4 address of the interface
-* Usage: `ip address <ip-address with mask> | no ip address <ip-address>`
-* Example: `ip address 2.2.2.2/24 | no ip address 2.2.2.2`
+
+`ip address <ip-address with mask> | no ip address <ip-address>` — Configures an IPv4 address of the interface.
+
 ```
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# ip address 2.2.2.2/24
@@ -463,9 +472,9 @@ Success
 ```
 
 ### ipv6 address
-Configures the IPv6 address of the interface
-* Usage: `ipv6 address <ipv6-address with mask> | no ipv6 address <ipv6-address>` 
-* Example: `ipv6 address a::e/64 | no ipv6 address a::e`
+
+`ipv6 address <ipv6-address with mask> | no ipv6 address <ipv6-address>` — Configures the IPv6 address of the interface.
+
 ```
 SONiC(config)# interface Ethernet 4
 SONiC(conf-if-Ethernet4)# ipv6 address a::e/64
@@ -475,11 +484,11 @@ Success
 ```
 
 # LLDP show
-Show the LLDP table.
 
-**Note: Sonic only supports 1 neighbor per interface.**
-* Usage `show lldp table`
-* Example:
+`show lldp table` — Displays the LLDP table.
+
+> **Note**: SONiC only supports one neighbor per interface.
+
 ```
 sonic# show lldp table
 ------------------------------------------------------------------------------------------------------
@@ -488,9 +497,10 @@ LocalPort           RemoteDevice        RemotePortID        Capability          
 Ethernet0           OS10                ethernet1/1/1:1     BOR                 ethernet1/1/1:1
 eth0                swtor-b2lab2-1409   ethernet1/1/9       BOR                 ethernet1/1/9
 ```
-Show LLDP neighbor(s) information
-* Usage `show lldp neighbors`
-* Example:
+## Show LLDP neighbor information
+
+`show lldp neighbors` — Displays LLDP neighbor information.
+
 ```
 sonic# show lldp neighbor
 -----------------------------------------------------------
@@ -533,9 +543,8 @@ Interface:   eth0,via: LLDP
 
 sonic#
 ```
+`show lldp neighbors <if-name>`
 
-* Usage `show lldp neighbors <if-name>`
-* Example:
 ```
 sonic# show lldp neighbor Ethernet0
 -----------------------------------------------------------
