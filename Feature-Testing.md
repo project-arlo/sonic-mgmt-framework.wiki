@@ -1,5 +1,6 @@
 This information describes the testing completed in the Project Arlo features. The intention is to describe the coverage of manual test cases that have been run so far, not necessarily to thoroughly document and provide evidence.
 
+# Contents
 [OpenConfig Models](#openconfig-models)
 * [openconfig-platform](#openconfig-platform)
 * [openconfig-system](#openconfig-system)
