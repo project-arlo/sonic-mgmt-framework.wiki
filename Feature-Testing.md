@@ -13,7 +13,7 @@ This section covers feature testing for the OpenConfig models supported in Proje
 ## openconfig-platform
 
 ### Tested CLI commands
-Date tested: 2019/07/23
+* Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
@@ -44,7 +44,7 @@ Date tested: 2019/07/23
 ## openconfig-system
 
 ### Tested CLI commands
-Date tested: 2019/07/23
+* Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
@@ -85,7 +85,7 @@ Date tested: 2019/07/23
 ## openconfig-interface
 
 ### Tested CLI commands
-Date tested: 2019/07/23
+* Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
@@ -126,7 +126,7 @@ Date tested: 2019/07/23
 ## openconfig-acl
 
 ### Tested CLI commands
-Date tested: 2019/07/23
+* Date tested: 2019/07/23
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
@@ -162,7 +162,7 @@ Date tested: 2019/07/23
 > **Note**: SONiC does not support multiple LLDP neighbors on a single interface.
 
 ### Tested CLI commands
-Date tested: 8/1/2019
+* Date tested: 8/1/2019
 
 | Command   | Description   | Result   | Notes |
 |:---|:---|:---|:---|
