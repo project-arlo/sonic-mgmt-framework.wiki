@@ -107,9 +107,9 @@ This section covers feature testing for the OpenConfig models supported in Proje
 
 ### YANG object testing
 
-# Date tested: 2019/07/23
-# REST paths tested using the Swagger UI
-# gNMI paths tested using gnmi-client CLI utility
+* Date tested: 2019/07/23
+* REST paths tested using the Swagger UI
+* gNMI paths tested using gnmi-client CLI utility
 
 | Object | Attribute | REST Result | gNMI Result | Notes |
 |:---|:---|:---|:---|:---|
