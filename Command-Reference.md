@@ -1,24 +1,24 @@
-Table of Contents
+Contents
 =================
 * [Introduction](#introduction)
-* [Basic Configuration And Show](#basic-configuration-and-show)
-* [ACL Configuration and Show](#acl-configuration-and-show)
-* [Interface Configuration and Show](#interface-configuration-and-show)
-* [LLDP show](#lldp-show)
+* [Basic configuration and show commands](#basic-configuration-and-show)
+* [ACL configuration and show commands](#acl-configuration-and-show)
+* [Interface configuration and show commands](#interface-configuration-and-show)
+* [LLDP show commands](#lldp-show)
 
 # Introduction
-The CLI provides an industry-standard way of configuring various functions of the switch. This document provides a list of supported commands, with a general description of the command, its arguments, and caveats.
+The CLI provides an industry-standard way of configuring various functions of the switch. This page provides a list of supported commands, with a general description of the command, its arguments, and caveats.
 
 ## REST/gNMI
-SONiC may also be configured and administered via a REST API and a gRPC Network Management Interface (gNMI) using YANG data models. Supported data models are documented in the [YANG Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference).
+SONiC may also be configured and administered via a REST API and a gRPC network management interface (gNMI) using YANG data models. Supported data models are explained in the [YANG Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference).
 
 # Basic Configuration and Show
 
-## Show System Status
-This sub-section explains some set of sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
+## `show system status`
+This section explains sub-commands that are used to display the status of various parameters pertaining to the physical state of the network node.
 
-### show system
-Displays system details like host name, current time and boot time
+### `show system`
+Displays system details like host name, current time, and boot time.
 * Usage: `show system`
 * Example:
 ```
@@ -36,7 +36,7 @@ Domain Name         :None
 ```
 Additional examples goes here
 ```
-### show system memory
+### `show system memory`
 Display memory usage and availability information
 * Usage: `show system memory`
 * Example:
