@@ -285,7 +285,7 @@ sonic(conf-if-Ethernet4)# no ip access-group test5-out1 out
 
 ## Interface show commands
 
-> **Note**: Auto-neg config/un-config is not supported.
+> **Auto-neg config/un-config is not supported.**
 
 ### show interface status
 
@@ -484,7 +484,7 @@ Success
 
 `show lldp table` — Displays the LLDP table.
 
-> **Note**: SONiC only supports one neighbor per interface.
+> **SONiC only supports one neighbor per interface.**
 
 ```
 sonic# show lldp table
