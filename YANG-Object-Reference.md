@@ -18,7 +18,7 @@ Model for representing a system component inventory, which can include hardware 
 
 * GET /openconfig-platform:components/component
 
-> **Currently it supports only system board EEPROM, to get system eeprom need to use "System Eeprom" as a key for the components key attribute. Bulk get request gets only system EEPROM info.**
+> **Currently it supports only system board EEPROM, to get system EEPROM need to use "System Eeprom" as a key for the components key attribute. Bulk get request gets only system EEPROM info.**
 
 ## [openconfig-interfaces.yang](https://github.com/openconfig/public/blob/master/release/models/interfaces/openconfig-interfaces.yang)
 
