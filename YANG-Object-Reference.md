@@ -118,7 +118,7 @@ module: openconfig-interfaces
 Defines configuration and operational state data for network access control lists
 
 ### Supported operations and container paths
-```
+```diff
 module: openconfig-acl
     +--rw acl
        +--rw config
