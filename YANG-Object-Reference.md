@@ -90,8 +90,8 @@ module: openconfig-interfaces
                    +--ro ifindex?        uint32
                    +--ro admin-status    enumeration
                    +--ro oper-status     enumeration
-                   +--ro last-change?    oc-types:timeticks64
-                   +--ro logical?        boolean
+-                  +--ro last-change?    oc-types:timeticks64
+-                  +--ro logical?        boolean
                    +--ro counters
                       +--ro in-octets?             oc-yang:counter64
                       +--ro in-pkts?               oc-yang:counter64
