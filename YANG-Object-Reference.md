@@ -25,7 +25,7 @@ Model for representing a system component inventory, which can include hardware 
 Model for managing network interfaces and subinterfaces.
 
 ### Supported operations and container paths
-```
+```diff
 module: openconfig-interfaces
     +--rw interfaces
        +--rw interface* [name]
@@ -34,14 +34,14 @@ module: openconfig-interfaces
           |  +--rw name?            string
           |  +--rw type             identityref
           |  +--rw mtu?             uint16
-          |  +--rw loopback-mode?   boolean
+-         |  +--rw loopback-mode?   boolean
           |  +--rw description?     string
           |  +--rw enabled?         boolean
           +--ro state
           |  +--ro name?            string
           |  +--ro type             identityref
           |  +--ro mtu?             uint16
-          |  +--ro loopback-mode?   boolean
+-         |  +--ro loopback-mode?   boolean
           |  +--ro description?     string
           |  +--ro enabled?         boolean
           |  +--ro ifindex?         uint32
@@ -75,7 +75,7 @@ module: openconfig-interfaces
           |  +--ro state
           |     +--ro up?     uint32
           |     +--ro down?   uint32
-          +--rw subinterfaces
+-          +--rw subinterfaces
              +--rw subinterface* [index]
                 +--rw index     -> ../config/index
                 +--rw config
@@ -145,9 +145,9 @@ module: openconfig-acl
        |           +--ro state
        |           |  +--ro sequence-id?       uint32
        |           |  +--ro description?       string
-       |           |  +--ro matched-packets?   oc-yang:counter64
-       |           |  +--ro matched-octets?    oc-yang:counter64
-       |           +--rw l2
+-      |           |  +--ro matched-packets?   oc-yang:counter64
+-      |           |  +--ro matched-octets?    oc-yang:counter64
+-      |           +--rw l2
        |           |  +--rw config
        |           |  |  +--rw source-mac?             oc-yang:mac-address
        |           |  |  +--rw source-mac-mask?        oc-yang:mac-address
