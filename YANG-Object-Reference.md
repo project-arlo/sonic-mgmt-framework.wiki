@@ -18,12 +18,12 @@ module: openconfig-system
        |  +--rw login-banner?   string
        |  +--rw motd-banner?    string
 +      +--ro state
-       |  +--ro hostname?           oc-inet:domain-name
++      |  +--ro hostname?           oc-inet:domain-name
        |  +--ro domain-name?        oc-inet:domain-name
        |  +--ro login-banner?       string
        |  +--ro motd-banner?        string
-       |  +--ro current-datetime?   oc-yang:date-and-time
-       |  +--ro boot-time?          oc-types:timeticks64
++      |  +--ro current-datetime?   oc-yang:date-and-time
++      |  +--ro boot-time?          oc-types:timeticks64
        +--rw clock
        |  +--rw config
        |  |  +--rw timezone-name?   timezone-name-type
@@ -286,9 +286,9 @@ module: openconfig-system
 +      +--rw memory
        |  +--rw config
        |  +--ro state
-       |     +--ro physical?   uint64
-       |     +--ro reserved?   uint64
-+      +--ro cpus
++      |     +--ro physical?   uint64
++      |     +--ro reserved?   uint64
+       +--ro cpus
        |  +--ro cpu* [index]
        |     +--ro index    -> ../state/index
        |     +--ro state
@@ -301,7 +301,7 @@ module: openconfig-system
        |        |  +--ro interval?   oc-types:stat-interval
        |        |  +--ro min-time?   oc-types:timeticks64
        |        |  +--ro max-time?   oc-types:timeticks64
-       |        +--ro user
++      |        +--ro user
        |        |  +--ro instant?    oc-types:percentage
        |        |  +--ro avg?        oc-types:percentage
        |        |  +--ro min?        oc-types:percentage
@@ -309,7 +309,7 @@ module: openconfig-system
        |        |  +--ro interval?   oc-types:stat-interval
        |        |  +--ro min-time?   oc-types:timeticks64
        |        |  +--ro max-time?   oc-types:timeticks64
-       |        +--ro kernel
++      |        +--ro kernel
        |        |  +--ro instant?    oc-types:percentage
        |        |  +--ro avg?        oc-types:percentage
        |        |  +--ro min?        oc-types:percentage
@@ -325,7 +325,7 @@ module: openconfig-system
        |        |  +--ro interval?   oc-types:stat-interval
        |        |  +--ro min-time?   oc-types:timeticks64
        |        |  +--ro max-time?   oc-types:timeticks64
-       |        +--ro idle
++      |        +--ro idle
        |        |  +--ro instant?    oc-types:percentage
        |        |  +--ro avg?        oc-types:percentage
        |        |  +--ro min?        oc-types:percentage
@@ -360,17 +360,17 @@ module: openconfig-system
 +      +--rw processes
        |  +--ro process* [pid]
        |     +--ro pid      -> ../state/pid
-       |     +--ro state
++      |     +--ro state
        |        +--ro pid?                  uint64
-       |        +--ro name?                 string
++      |        +--ro name?                 string
        |        +--ro args*                 string
-       |        +--ro start-time?           uint64
-       |        +--ro uptime?               oc-types:timeticks64
-       |        +--ro cpu-usage-user?       oc-types:timeticks64
-       |        +--ro cpu-usage-system?     oc-types:timeticks64
++      |        +--ro start-time?           uint64
++      |        +--ro uptime?               oc-types:timeticks64
++      |        +--ro cpu-usage-user?       oc-types:timeticks64
++      |        +--ro cpu-usage-system?     oc-types:timeticks64
        |        +--ro cpu-utilization?      oc-types:percentage
-       |        +--ro memory-usage?         uint64
-       |        +--ro memory-utilization?   oc-types:percentage
++      |        +--ro memory-usage?         uint64
++      |        +--ro memory-utilization?   oc-types:percentage
        +--ro alarms
        |  +--ro alarm* [id]
        |     +--ro id        -> ../state/id
@@ -423,18 +423,18 @@ module: openconfig-platform
           +--ro state
           |  +--ro name?               string
           |  +--ro type?               union
-          |  +--ro id?                 string
-          |  +--ro location?           string
-          |  +--ro description?        string
-          |  +--ro mfg-name?           string
-          |  +--ro mfg-date?           oc-yang:date
-          |  +--ro hardware-version?   string
++         |  +--ro id?                 string
++         |  +--ro location?           string
++         |  +--ro description?        string
++         |  +--ro mfg-name?           string
++         |  +--ro mfg-date?           oc-yang:date
++         |  +--ro hardware-version?   string
           |  +--ro firmware-version?   string
-          |  +--ro software-version?   string
-          |  +--ro serial-no?          string
-          |  +--ro part-no?            string
-          |  +--ro removable?          boolean
-          |  +--ro oper-status?        identityref
++         |  +--ro software-version?   string
++         |  +--ro serial-no?          string
++         |  +--ro part-no?            string
++         |  +--ro removable?          boolean
++         |  +--ro oper-status?        identityref
           |  +--ro empty?              boolean
           |  +--ro parent?             -> ../../../component/config/name
           |  +--ro temperature
@@ -607,7 +607,7 @@ module: openconfig-interfaces
 +         |     |  |     +--ro oc-ip:state
 +         |     |  |     |  +--ro oc-ip:ip?              oc-inet:ipv4-address
 +         |     |  |     |  +--ro oc-ip:prefix-length?   uint8
-+         |     |  |     |  +--ro oc-ip:origin?          ip-address-origin
+          |     |  |     |  +--ro oc-ip:origin?          ip-address-origin
           |     |  |     +--rw oc-ip:vrrp
           |     |  |        +--rw oc-ip:vrrp-group* [virtual-router-id]
           |     |  |           +--rw oc-ip:virtual-router-id     -> ../config/virtual-router-id
