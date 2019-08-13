@@ -564,30 +564,30 @@ module: openconfig-acl
        +--rw config
        +--ro state
        |  +--ro counter-capability?   identityref
-       +--rw acl-sets
-       |  +--rw acl-set* [name type]
-       |     +--rw name           -> ../config/name
++      +--rw acl-sets
++      |  +--rw acl-set* [name type]
++      |     +--rw name           -> ../config/name
        |     +--rw type           -> ../config/type
-       |     +--rw config
-       |     |  +--rw name?          string
++      |     +--rw config
++      |     |  +--rw name?          string
        |     |  +--rw type?          identityref
        |     |  +--rw description?   string
-       |     +--ro state
-       |     |  +--ro name?          string
++      |     +--ro state
++      |     |  +--ro name?          string
        |     |  +--ro type?          identityref
        |     |  +--ro description?   string
-       |     +--rw acl-entries
-       |        +--rw acl-entry* [sequence-id]
-       |           +--rw sequence-id        -> ../config/sequence-id
-       |           +--rw config
-       |           |  +--rw sequence-id?   uint32
-       |           |  +--rw description?   string
++      |     +--rw acl-entries
++      |        +--rw acl-entry* [sequence-id]
++      |           +--rw sequence-id        -> ../config/sequence-id
++      |           +--rw config
++      |           |  +--rw sequence-id?   uint32
++      |           |  +--rw description?   string
        |           +--ro state
        |           |  +--ro sequence-id?       uint32
        |           |  +--ro description?       string
--      |           |  +--ro matched-packets?   oc-yang:counter64
--      |           |  +--ro matched-octets?    oc-yang:counter64
--      |           +--rw l2
+       |           |  +--ro matched-packets?   oc-yang:counter64
+       |           |  +--ro matched-octets?    oc-yang:counter64
+       |           +--rw l2
        |           |  +--rw config
        |           |  |  +--rw source-mac?             oc-yang:mac-address
        |           |  |  +--rw source-mac-mask?        oc-yang:mac-address
@@ -600,12 +600,12 @@ module: openconfig-acl
        |           |     +--ro destination-mac?        oc-yang:mac-address
        |           |     +--ro destination-mac-mask?   oc-yang:mac-address
        |           |     +--ro ethertype?              oc-pkt-match-types:ethertype-type
-       |           +--rw ipv4
-       |           |  +--rw config
-       |           |  |  +--rw source-address?        oc-inet:ipv4-prefix
-       |           |  |  +--rw destination-address?   oc-inet:ipv4-prefix
-       |           |  |  +--rw dscp?                  oc-inet:dscp
-       |           |  |  +--rw protocol?              oc-pkt-match-types:ip-protocol-type
++      |           +--rw ipv4
++      |           |  +--rw config
++      |           |  |  +--rw source-address?        oc-inet:ipv4-prefix
++      |           |  |  +--rw destination-address?   oc-inet:ipv4-prefix
++      |           |  |  +--rw dscp?                  oc-inet:dscp
++      |           |  |  +--rw protocol?              oc-pkt-match-types:ip-protocol-type
        |           |  |  +--rw hop-limit?             uint8
        |           |  +--ro state
        |           |     +--ro source-address?        oc-inet:ipv4-prefix
