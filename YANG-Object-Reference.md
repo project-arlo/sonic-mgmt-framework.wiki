@@ -416,7 +416,7 @@ Model for representing a system component inventory, which can include hardware 
 ```diff
 module: openconfig-platform
     +--rw components
-       +--rw component* [name]
++      +--rw component* [name]
           +--rw name                  -> ../config/name
           +--rw config
           |  +--rw name?   string
