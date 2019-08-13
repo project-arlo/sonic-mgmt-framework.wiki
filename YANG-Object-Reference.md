@@ -361,7 +361,7 @@ module: openconfig-system
        |  +--ro process* [pid]
        |     +--ro pid      -> ../state/pid
 +      |     +--ro state
-       |        +--ro pid?                  uint64
++      |        +--ro pid?                  uint64
 +      |        +--ro name?                 string
        |        +--ro args*                 string
 +      |        +--ro start-time?           uint64
