@@ -1046,25 +1046,25 @@ module: openconfig-acl
 +      +--rw acl-sets
 +      |  +--rw acl-set* [name type]
 +      |     +--rw name           -> ../config/name
-       |     +--rw type           -> ../config/type
++      |     +--rw type           -> ../config/type
 +      |     +--rw config
 +      |     |  +--rw name?          string
-       |     |  +--rw type?          identityref
-       |     |  +--rw description?   string
++      |     |  +--rw type?          identityref
++      |     |  +--rw description?   string
 +      |     +--ro state
 +      |     |  +--ro name?          string
-       |     |  +--ro type?          identityref
-       |     |  +--ro description?   string
++      |     |  +--ro type?          identityref
++      |     |  +--ro description?   string
 +      |     +--rw acl-entries
 +      |        +--rw acl-entry* [sequence-id]
 +      |           +--rw sequence-id        -> ../config/sequence-id
 +      |           +--rw config
 +      |           |  +--rw sequence-id?   uint32
 +      |           |  +--rw description?   string
-       |           +--ro state
-       |           |  +--ro sequence-id?       uint32
-       |           |  +--ro description?       string
-       |           |  +--ro matched-packets?   oc-yang:counter64
++      |           +--ro state
++      |           |  +--ro sequence-id?       uint32
++      |           |  +--ro description?       string
++      |           |  +--ro matched-packets?   oc-yang:counter64
        |           |  +--ro matched-octets?    oc-yang:counter64
        |           +--rw l2
        |           |  +--rw config
@@ -1114,10 +1114,10 @@ module: openconfig-acl
 +      |           |  |  +--rw source-port?        oc-pkt-match-types:port-num-range
 +      |           |  |  +--rw destination-port?   oc-pkt-match-types:port-num-range
 +      |           |  |  +--rw tcp-flags*          identityref
-       |           |  +--ro state
-       |           |     +--ro source-port?        oc-pkt-match-types:port-num-range
-       |           |     +--ro destination-port?   oc-pkt-match-types:port-num-range
-       |           |     +--ro tcp-flags*          identityref
++      |           |  +--ro state
++      |           |     +--ro source-port?        oc-pkt-match-types:port-num-range
++      |           |     +--ro destination-port?   oc-pkt-match-types:port-num-range
++      |           |     +--ro tcp-flags*          identityref
        |           +--rw input-interface
        |           |  +--rw config
        |           |  +--ro state
@@ -1132,8 +1132,8 @@ module: openconfig-acl
 +      |              +--rw config
 +      |              |  +--rw forwarding-action    identityref
        |              |  +--rw log-action?          identityref
-       |              +--ro state
-       |                 +--ro forwarding-action    identityref
++      |              +--ro state
++      |                 +--ro forwarding-action    identityref
        |                 +--ro log-action?          identityref
        +--rw interfaces
           +--rw interface* [id]
@@ -1150,38 +1150,38 @@ module: openconfig-acl
              |     +--ro interface?      -> /oc-if:interfaces/interface/name
              |     +--ro subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
 +            +--rw ingress-acl-sets
-             |  +--rw ingress-acl-set* [set-name type]
-             |     +--rw set-name       -> ../config/set-name
-             |     +--rw type           -> ../config/type
-             |     +--rw config
-             |     |  +--rw set-name?   -> ../../../../../../acl-sets/acl-set/config/name
-             |     |  +--rw type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
-             |     +--ro state
-             |     |  +--ro set-name?   -> ../../../../../../acl-sets/acl-set/config/name
-             |     |  +--ro type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
++            |  +--rw ingress-acl-set* [set-name type]
++            |     +--rw set-name       -> ../config/set-name
++            |     +--rw type           -> ../config/type
++            |     +--rw config
++            |     |  +--rw set-name?   -> ../../../../../../acl-sets/acl-set/config/name
++            |     |  +--rw type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
++            |     +--ro state
++            |     |  +--ro set-name?   -> ../../../../../../acl-sets/acl-set/config/name
++            |     |  +--ro type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
 +            |     +--ro acl-entries
 +            |        +--ro acl-entry* [sequence-id]
 +            |           +--ro sequence-id    -> ../state/sequence-id
-             |           +--ro state
-             |              +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
-             |              +--ro matched-packets?   oc-yang:counter64
++            |           +--ro state
++            |              +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
++            |              +--ro matched-packets?   oc-yang:counter64
              |              +--ro matched-octets?    oc-yang:counter64
 +            +--rw egress-acl-sets
-                +--rw egress-acl-set* [set-name type]
-                   +--rw set-name       -> ../config/set-name
-                   +--rw type           -> ../config/type
-                   +--rw config
-                   |  +--rw set-name?   -> ../../../../../../acl-sets/acl-set/config/name
-                   |  +--rw type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
-                   +--ro state
-                   |  +--ro set-name?   -> ../../../../../../acl-sets/acl-set/config/name
-                   |  +--ro type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
++               +--rw egress-acl-set* [set-name type]
++                  +--rw set-name       -> ../config/set-name
++                  +--rw type           -> ../config/type
++                  +--rw config
++                  |  +--rw set-name?   -> ../../../../../../acl-sets/acl-set/config/name
++                  |  +--rw type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
++                  +--ro state
++                  |  +--ro set-name?   -> ../../../../../../acl-sets/acl-set/config/name
++                  |  +--ro type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
 +                  +--ro acl-entries
 +                     +--ro acl-entry* [sequence-id]
 +                        +--ro sequence-id    -> ../state/sequence-id
-                         +--ro state
-                            +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
-                            +--ro matched-packets?   oc-yang:counter64
++                        +--ro state
++                           +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
++                           +--ro matched-packets?   oc-yang:counter64
                             +--ro matched-octets?    oc-yang:counter64
 
 ``` 
