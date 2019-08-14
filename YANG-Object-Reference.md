@@ -1159,9 +1159,9 @@ module: openconfig-acl
              |     +--ro state
              |     |  +--ro set-name?   -> ../../../../../../acl-sets/acl-set/config/name
              |     |  +--ro type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
-             |     +--ro acl-entries
-             |        +--ro acl-entry* [sequence-id]
-             |           +--ro sequence-id    -> ../state/sequence-id
++            |     +--ro acl-entries
++            |        +--ro acl-entry* [sequence-id]
++            |           +--ro sequence-id    -> ../state/sequence-id
              |           +--ro state
              |              +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
              |              +--ro matched-packets?   oc-yang:counter64
@@ -1176,9 +1176,9 @@ module: openconfig-acl
                    +--ro state
                    |  +--ro set-name?   -> ../../../../../../acl-sets/acl-set/config/name
                    |  +--ro type?       -> ../../../../../../acl-sets/acl-set[name=current()/../set-name]/config/type
-                   +--ro acl-entries
-                      +--ro acl-entry* [sequence-id]
-                         +--ro sequence-id    -> ../state/sequence-id
++                  +--ro acl-entries
++                     +--ro acl-entry* [sequence-id]
++                        +--ro sequence-id    -> ../state/sequence-id
                          +--ro state
                             +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
                             +--ro matched-packets?   oc-yang:counter64
@@ -1191,7 +1191,7 @@ module: openconfig-acl
 Defines configuration and operational state data for the LLDP protocol.
 
 ### Supported operations and container paths
-```
+```diff
 module: openconfig-lldp
     +--rw lldp
        +--rw config
@@ -1220,9 +1220,9 @@ module: openconfig-lldp
        |     +--ro last-clear?         yang:date-and-time
        |     +--ro tlv-accepted?       yang:counter64
        |     +--ro entries-aged-out?   yang:counter64
-       +--rw interfaces
-          +--rw interface* [name]
-             +--rw name         -> ../config/name
++       +--rw interfaces
++          +--rw interface* [name]
++            +--rw name         -> ../config/name
              +--rw config
              |  +--rw name?      oc-if:base-interface-ref
              |  +--rw enabled?   boolean
@@ -1238,7 +1238,7 @@ module: openconfig-lldp
              |     +--ro tlv-unknown?       yang:counter64
              |     +--ro last-clear?        yang:date-and-time
              |     +--ro frame-error-out?   yang:counter64
-             +--ro neighbors
++            +--ro neighbors
                 +--ro neighbor* [id]
                    +--ro id              -> ../state/id
                    +--ro config
