@@ -415,7 +415,7 @@ module: openconfig-platform
           +--rw name                  -> ../config/name
           +--rw config
           |  +--rw name?   string
-          +--ro state
++         +--ro state
           |  +--ro name?               string
           |  +--ro type?               union
 +         |  +--ro id?                 string
