@@ -7,7 +7,7 @@ Model for managing system-wide services and functions on network devices.
 
 ```diff
 module: openconfig-system
-    +--rw system
++   +--rw system
        +--rw config
        |  +--rw hostname?       oc-inet:domain-name
        |  +--rw domain-name?    oc-inet:domain-name
@@ -410,7 +410,7 @@ Model for representing a system component inventory, which can include hardware 
 > **Currently it supports only system board EEPROM, to get system EEPROM need to use "System Eeprom" as a key for the components key attribute. Bulk get request gets only system EEPROM info.**
 ```diff
 module: openconfig-platform
-    +--rw components
++   +--rw components
 +      +--rw component* [name]
           +--rw name                  -> ../config/name
           +--rw config
