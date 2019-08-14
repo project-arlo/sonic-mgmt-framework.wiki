@@ -284,10 +284,10 @@ module: openconfig-system
        |  +--ro state
 +      |     +--ro physical?   uint64
 +      |     +--ro reserved?   uint64
-       +--ro cpus
++      +--ro cpus
        |  +--ro cpu* [index]
        |     +--ro index    -> ../state/index
-       |     +--ro state
++      |     +--ro state
        |        +--ro index?                union
        |        +--ro total
        |        |  +--ro instant?    oc-types:percentage
