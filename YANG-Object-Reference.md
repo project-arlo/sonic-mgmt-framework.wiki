@@ -5,10 +5,6 @@ Model for managing system-wide services and functions on network devices.
 
 ### Supported operations and container paths
 
-* GET /openconfig-system:system/state
-* GET /openconfig-system:system/memory
-* GET /openconfig-system:system/cpus
-* GET /openconfig-system:system/processes
 ```diff
 module: openconfig-system
     +--rw system
@@ -410,7 +406,6 @@ Model for representing a system component inventory, which can include hardware 
 
 ### Supported operations and container paths
 
-* GET /openconfig-platform:components/component
 
 > **Currently it supports only system board EEPROM, to get system EEPROM need to use "System Eeprom" as a key for the components key attribute. Bulk get request gets only system EEPROM info.**
 ```diff
