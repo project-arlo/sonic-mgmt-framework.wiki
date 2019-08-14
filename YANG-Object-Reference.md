@@ -1160,7 +1160,7 @@ module: openconfig-acl
 +            |           +--ro state
 +            |              +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
 +            |              +--ro matched-packets?   oc-yang:counter64
-             |              +--ro matched-octets?    oc-yang:counter64
++            |              +--ro matched-octets?    oc-yang:counter64
 +            +--rw egress-acl-sets
 +               +--rw egress-acl-set* [set-name type]
 +                  +--rw set-name       -> ../config/set-name
@@ -1177,7 +1177,7 @@ module: openconfig-acl
 +                        +--ro state
 +                           +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
 +                           +--ro matched-packets?   oc-yang:counter64
-                            +--ro matched-octets?    oc-yang:counter64
++                           +--ro matched-octets?    oc-yang:counter64
 
 ``` 
 
