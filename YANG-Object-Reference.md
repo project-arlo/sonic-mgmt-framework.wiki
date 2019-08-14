@@ -1109,11 +1109,11 @@ module: openconfig-acl
        |           |     +--ro dscp?                     oc-inet:dscp
        |           |     +--ro protocol?                 oc-pkt-match-types:ip-protocol-type
        |           |     +--ro hop-limit?                uint8
-       |           +--rw transport
-       |           |  +--rw config
-       |           |  |  +--rw source-port?        oc-pkt-match-types:port-num-range
-       |           |  |  +--rw destination-port?   oc-pkt-match-types:port-num-range
-       |           |  |  +--rw tcp-flags*          identityref
++      |           +--rw transport
++      |           |  +--rw config
++      |           |  |  +--rw source-port?        oc-pkt-match-types:port-num-range
++      |           |  |  +--rw destination-port?   oc-pkt-match-types:port-num-range
++      |           |  |  +--rw tcp-flags*          identityref
        |           |  +--ro state
        |           |     +--ro source-port?        oc-pkt-match-types:port-num-range
        |           |     +--ro destination-port?   oc-pkt-match-types:port-num-range
@@ -1128,9 +1128,9 @@ module: openconfig-acl
        |           |     +--ro state
        |           |        +--ro interface?      -> /oc-if:interfaces/interface/name
        |           |        +--ro subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
-       |           +--rw actions
-       |              +--rw config
-       |              |  +--rw forwarding-action    identityref
++      |           +--rw actions
++      |              +--rw config
++      |              |  +--rw forwarding-action    identityref
        |              |  +--rw log-action?          identityref
        |              +--ro state
        |                 +--ro forwarding-action    identityref
@@ -1149,7 +1149,7 @@ module: openconfig-acl
              |  +--ro state
              |     +--ro interface?      -> /oc-if:interfaces/interface/name
              |     +--ro subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
-             +--rw ingress-acl-sets
++            +--rw ingress-acl-sets
              |  +--rw ingress-acl-set* [set-name type]
              |     +--rw set-name       -> ../config/set-name
              |     +--rw type           -> ../config/type
@@ -1166,7 +1166,7 @@ module: openconfig-acl
              |              +--ro sequence-id?       -> /acl/acl-sets/acl-set[name=current()/../../../../set-name][type=current()/../../../../type]/acl-entries/acl-entry/sequence-id
              |              +--ro matched-packets?   oc-yang:counter64
              |              +--ro matched-octets?    oc-yang:counter64
-             +--rw egress-acl-sets
++            +--rw egress-acl-sets
                 +--rw egress-acl-set* [set-name type]
                    +--rw set-name       -> ../config/set-name
                    +--rw type           -> ../config/type
