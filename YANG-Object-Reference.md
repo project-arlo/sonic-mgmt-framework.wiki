@@ -1215,8 +1215,8 @@ module: openconfig-lldp
        |     +--ro last-clear?         yang:date-and-time
        |     +--ro tlv-accepted?       yang:counter64
        |     +--ro entries-aged-out?   yang:counter64
-+       +--rw interfaces
-+          +--rw interface* [name]
++      +--rw interfaces
++         +--rw interface* [name]
 +            +--rw name         -> ../config/name
              +--rw config
              |  +--rw name?      oc-if:base-interface-ref
