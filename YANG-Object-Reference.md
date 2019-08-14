@@ -1034,7 +1034,7 @@ Defines configuration and operational state data for network access control list
 ### Supported operations and container paths
 ```diff
 module: openconfig-acl
-    +--rw acl
++   +--rw acl
        +--rw config
        +--ro state
        |  +--ro counter-capability?   identityref
@@ -1060,20 +1060,20 @@ module: openconfig-acl
 +      |           |  +--ro sequence-id?       uint32
 +      |           |  +--ro description?       string
 +      |           |  +--ro matched-packets?   oc-yang:counter64
-       |           |  +--ro matched-octets?    oc-yang:counter64
-       |           +--rw l2
-       |           |  +--rw config
++      |           |  +--ro matched-octets?    oc-yang:counter64
++      |           +--rw l2
++      |           |  +--rw config
        |           |  |  +--rw source-mac?             oc-yang:mac-address
        |           |  |  +--rw source-mac-mask?        oc-yang:mac-address
        |           |  |  +--rw destination-mac?        oc-yang:mac-address
-       |           |  |  +--rw destination-mac-mask?   oc-yang:mac-address
-       |           |  |  +--rw ethertype?              oc-pkt-match-types:ethertype-type
-       |           |  +--ro state
+       |           |  |  +--rw destination-mac-mask?   oc-yang:mac-address+
++      |           |  |  +--rw ethertype?              oc-pkt-match-types:ethertype-type
++      |           |  +--ro state
        |           |     +--ro source-mac?             oc-yang:mac-address
        |           |     +--ro source-mac-mask?        oc-yang:mac-address
        |           |     +--ro destination-mac?        oc-yang:mac-address
        |           |     +--ro destination-mac-mask?   oc-yang:mac-address
-       |           |     +--ro ethertype?              oc-pkt-match-types:ethertype-type
++      |           |     +--ro ethertype?              oc-pkt-match-types:ethertype-type
 +      |           +--rw ipv4
 +      |           |  +--rw config
 +      |           |  |  +--rw source-address?        oc-inet:ipv4-prefix
@@ -1087,22 +1087,22 @@ module: openconfig-acl
 +      |           |     +--ro dscp?                  oc-inet:dscp
 +      |           |     +--ro protocol?              oc-pkt-match-types:ip-protocol-type
        |           |     +--ro hop-limit?             uint8
-       |           +--rw ipv6
-       |           |  +--rw config
-       |           |  |  +--rw source-address?           oc-inet:ipv6-prefix
-       |           |  |  +--rw source-flow-label?        oc-inet:ipv6-flow-label
-       |           |  |  +--rw destination-address?      oc-inet:ipv6-prefix
-       |           |  |  +--rw destination-flow-label?   oc-inet:ipv6-flow-label
-       |           |  |  +--rw dscp?                     oc-inet:dscp
-       |           |  |  +--rw protocol?                 oc-pkt-match-types:ip-protocol-type
++      |           +--rw ipv6
++      |           |  +--rw config
++      |           |  |  +--rw source-address?           oc-inet:ipv6-prefix
++      |           |  |  +--rw source-flow-label?        oc-inet:ipv6-flow-label
++      |           |  |  +--rw destination-address?      oc-inet:ipv6-prefix
++      |           |  |  +--rw destination-flow-label?   oc-inet:ipv6-flow-label
++      |           |  |  +--rw dscp?                     oc-inet:dscp
++      |           |  |  +--rw protocol?                 oc-pkt-match-types:ip-protocol-type
        |           |  |  +--rw hop-limit?                uint8
-       |           |  +--ro state
-       |           |     +--ro source-address?           oc-inet:ipv6-prefix
-       |           |     +--ro source-flow-label?        oc-inet:ipv6-flow-label
-       |           |     +--ro destination-address?      oc-inet:ipv6-prefix
-       |           |     +--ro destination-flow-label?   oc-inet:ipv6-flow-label
-       |           |     +--ro dscp?                     oc-inet:dscp
-       |           |     +--ro protocol?                 oc-pkt-match-types:ip-protocol-type
++      |           |  +--ro state
++      |           |     +--ro source-address?           oc-inet:ipv6-prefix
++      |           |     +--ro source-flow-label?        oc-inet:ipv6-flow-label
++      |           |     +--ro destination-address?      oc-inet:ipv6-prefix
++      |           |     +--ro destination-flow-label?   oc-inet:ipv6-flow-label
++      |           |     +--ro dscp?                     oc-inet:dscp
++      |           |     +--ro protocol?                 oc-pkt-match-types:ip-protocol-type
        |           |     +--ro hop-limit?                uint8
 +      |           +--rw transport
 +      |           |  +--rw config
@@ -1113,12 +1113,12 @@ module: openconfig-acl
 +      |           |     +--ro source-port?        oc-pkt-match-types:port-num-range
 +      |           |     +--ro destination-port?   oc-pkt-match-types:port-num-range
 +      |           |     +--ro tcp-flags*          identityref
-       |           +--rw input-interface
-       |           |  +--rw config
++      |           +--rw input-interface
++      |           |  +--rw config
        |           |  +--ro state
-       |           |  +--rw interface-ref
-       |           |     +--rw config
-       |           |     |  +--rw interface?      -> /oc-if:interfaces/interface/name
++      |           |  +--rw interface-ref
++      |           |     +--rw config
++      |           |     |  +--rw interface?      -> /oc-if:interfaces/interface/name
        |           |     |  +--rw subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
        |           |     +--ro state
        |           |        +--ro interface?      -> /oc-if:interfaces/interface/name
@@ -1130,20 +1130,20 @@ module: openconfig-acl
 +      |              +--ro state
 +      |                 +--ro forwarding-action    identityref
        |                 +--ro log-action?          identityref
-       +--rw interfaces
-          +--rw interface* [id]
-             +--rw id                  -> ../config/id
-             +--rw config
-             |  +--rw id?   oc-if:interface-id
-             +--ro state
-             |  +--ro id?   oc-if:interface-id
-             +--rw interface-ref
-             |  +--rw config
-             |  |  +--rw interface?      -> /oc-if:interfaces/interface/name
-             |  |  +--rw subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
-             |  +--ro state
-             |     +--ro interface?      -> /oc-if:interfaces/interface/name
-             |     +--ro subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
++      +--rw interfaces
++         +--rw interface* [id]
++            +--rw id                  -> ../config/id
++            +--rw config
++            |  +--rw id?   oc-if:interface-id
++            +--ro state
++            |  +--ro id?   oc-if:interface-id
++            +--rw interface-ref
++            |  +--rw config
++            |  |  +--rw interface?      -> /oc-if:interfaces/interface/name
++            |  |  +--rw subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
++            |  +--ro state
++            |     +--ro interface?      -> /oc-if:interfaces/interface/name
++            |     +--ro subinterface?   -> /oc-if:interfaces/interface[oc-if:name=current()/../interface]/subinterfaces/subinterface/index
 +            +--rw ingress-acl-sets
 +            |  +--rw ingress-acl-set* [set-name type]
 +            |     +--rw set-name       -> ../config/set-name
@@ -1188,7 +1188,7 @@ Defines configuration and operational state data for the LLDP protocol.
 ### Supported operations and container paths
 ```diff
 module: openconfig-lldp
-    +--rw lldp
++   +--rw lldp
        +--rw config
        |  +--rw enabled?                      boolean
        |  +--rw hello-timer?                  uint64
