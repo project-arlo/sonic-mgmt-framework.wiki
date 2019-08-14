@@ -1086,11 +1086,11 @@ module: openconfig-acl
 +      |           |  |  +--rw dscp?                  oc-inet:dscp
 +      |           |  |  +--rw protocol?              oc-pkt-match-types:ip-protocol-type
        |           |  |  +--rw hop-limit?             uint8
-       |           |  +--ro state
-       |           |     +--ro source-address?        oc-inet:ipv4-prefix
-       |           |     +--ro destination-address?   oc-inet:ipv4-prefix
-       |           |     +--ro dscp?                  oc-inet:dscp
-       |           |     +--ro protocol?              oc-pkt-match-types:ip-protocol-type
++      |           |  +--ro state
++      |           |     +--ro source-address?        oc-inet:ipv4-prefix
++      |           |     +--ro destination-address?   oc-inet:ipv4-prefix
++      |           |     +--ro dscp?                  oc-inet:dscp
++      |           |     +--ro protocol?              oc-pkt-match-types:ip-protocol-type
        |           |     +--ro hop-limit?             uint8
        |           +--rw ipv6
        |           |  +--rw config
