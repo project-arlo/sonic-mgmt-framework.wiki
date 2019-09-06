@@ -1235,22 +1235,22 @@ module: openconfig-lldp
              |     +--ro frame-error-out?   yang:counter64
 +            +--ro neighbors
 +               +--ro neighbor* [id]
-                   +--ro id              -> ../state/id
++                  +--ro id              -> ../state/id
                    +--ro config
-                   +--ro state
-                   |  +--ro system-name?               string
-                   |  +--ro system-description?        string
-                   |  +--ro chassis-id?                string
-                   |  +--ro chassis-id-type?           oc-lldp-types:chassis-id-type
-                   |  +--ro id?                        string
-                   |  +--ro age?                       uint64
-                   |  +--ro last-update?               int64
-                   |  +--ro ttl?                       uint16
-                   |  +--ro port-id?                   string
-                   |  +--ro port-id-type?              oc-lldp-types:port-id-type
-                   |  +--ro port-description?          string
-                   |  +--ro management-address?        string
-                   |  +--ro management-address-type?   string
++                  +--ro state
++                  |  +--ro system-name?               string
++                  |  +--ro system-description?        string
++                  |  +--ro chassis-id?                string
++                  |  +--ro chassis-id-type?           oc-lldp-types:chassis-id-type
++                  |  +--ro id?                        string
++                  |  +--ro age?                       uint64
++                  |  +--ro last-update?               int64
++                  |  +--ro ttl?                       uint16
++                  |  +--ro port-id?                   string
++                  |  +--ro port-id-type?              oc-lldp-types:port-id-type
++                  |  +--ro port-description?          string
++                  |  +--ro management-address?        string
++                  |  +--ro management-address-type?   string
                    +--ro custom-tlvs
                    |  +--ro tlv* [type oui oui-subtype]
                    |     +--ro type           -> ../state/type
@@ -1262,12 +1262,12 @@ module: openconfig-lldp
                    |        +--ro oui?           string
                    |        +--ro oui-subtype?   string
                    |        +--ro value?         binary
-                   +--ro capabilities
-                      +--ro capability* [name]
-                         +--ro name      -> ../state/name
++                  +--ro capabilities
++                     +--ro capability* [name]
++                        +--ro name      -> ../state/name
                          +--ro config
-                         +--ro state
-                            +--ro name?      identityref
-                            +--ro enabled?   boolean
++                        +--ro state
++                           +--ro name?      identityref
++                           +--ro enabled?   boolean
 
 ```
