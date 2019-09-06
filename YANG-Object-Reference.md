@@ -1233,8 +1233,8 @@ module: openconfig-lldp
              |     +--ro tlv-unknown?       yang:counter64
              |     +--ro last-clear?        yang:date-and-time
              |     +--ro frame-error-out?   yang:counter64
-             +--ro neighbors
-                +--ro neighbor* [id]
++            +--ro neighbors
++               +--ro neighbor* [id]
                    +--ro id              -> ../state/id
                    +--ro config
                    +--ro state
