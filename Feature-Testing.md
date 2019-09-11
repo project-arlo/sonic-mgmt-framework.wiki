@@ -117,7 +117,7 @@ This section covers feature testing for the OpenConfig models supported in Proje
 | /openconfig-interfaces:interfaces/interface={name} | Get Request | ✔️ | ✔️ |  |
 | /openconfig-interfaces:interfaces/interface={name}/config/ |  | ✔️ | ✔️ | |
 | /openconfig-interfaces:interfaces/interface={name}/state/ | | ✔️ | ✔️ | |
-| /openconfig-interfaces:interfaces/interface={name}/state/admin-status | enabled | ✔️ | ✔️ |  | 
+| /openconfig-interfaces:interfaces/interface={name}/state/admin-status | Get request for admin-status | ✔️ | ✔️ |  | 
 | /openconfig-interfaces:interfaces/interface={name}/state/mtu| Get request for mtu | ✔️ | ✔️ |  |
 | /openconfig-interfaces:interfaces/interface={name}/config/mtu| Set request for mtu| ✔️ | ✔️ | |
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}| get request for ipv4 address| ✔️ | ❌ | Not supported get type | 
