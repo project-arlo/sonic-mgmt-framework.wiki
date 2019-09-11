@@ -117,11 +117,11 @@ This section covers feature testing for the OpenConfig models supported in Proje
 | /openconfig-interfaces:interfaces/interface={name} | Get Request | ✔️ | ✔️ |  |
 | /openconfig-interfaces:interfaces/interface={name}/config/ |  | ✔️ | ✔️ | |
 | /openconfig-interfaces:interfaces/interface={name}/state/ | | ✔️ | ✔️ | |
-| /openconfig-interfaces:interfaces/interface={name}/config/enabled | enabled | ❌ | ❌ | Not supported get type | 
-| /openconfig-interfaces:interfaces/interface={name}/config/mtu| Get request for mtu | ❌ | ❌ | Not supported get type |
+| /openconfig-interfaces:interfaces/interface={name}/state/admin-status | enabled | ✔️ | ✔️ |  | 
+| /openconfig-interfaces:interfaces/interface={name}/state/mtu| Get request for mtu | ✔️ | ✔️ |  |
 | /openconfig-interfaces:interfaces/interface={name}/config/mtu| Set request for mtu| ✔️ | ✔️ | |
-| /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}| get request for ipv4| ✔️ | ❌ | Not supported get type | 
-| /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}| get request for ipv6| ✔️ | ❌ | Not supported get type |
+| /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}| get request for ipv4 address| ✔️ | ❌ | Not supported get type | 
+| /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}| get request for ipv6 address| ✔️ | ❌ | Not supported get type |
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}/config| set request for ipv4| ✔️ | ✔️ |  | 
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv6/addresses/address={ip}/config| set request for ipv6| ✔️ | ✔️ |  |
 | /openconfig-interfaces:interfaces/interface={name}/subinterfaces/subinterface={index}/openconfig-if-ip:ipv4/addresses/address={ip}/config/prefix-length| remove ipv4 address| ✔️ | ✔️ |  |
