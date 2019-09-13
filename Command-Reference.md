@@ -10,6 +10,10 @@ The CLI provides an industry-standard way of configuring various functions of th
 ## REST/gNMI
 SONiC may also be configured and administered via a REST API and a gRPC network management interface (gNMI) using YANG data models. Supported data models are explained in the [YANG Object Reference](https://github.com/project-arlo/sonic-mgmt-framework/wiki/YANG-Object-Reference).
 
+## Starting the CLI
+1.	Login to the switch and execute `docker exec -it mgmt bash` to get into the mgmt container.
+2.	Execute “clish_start” from the mgmt container launch CLISH, using `/usr/sbin/cli/clish_start`
+
 # Basic configuration and show
 
 ### show system status
