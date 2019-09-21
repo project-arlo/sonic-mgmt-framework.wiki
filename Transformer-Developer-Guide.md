@@ -66,5 +66,7 @@ module openconfig-acl-annot {
     }
 
 
+## 2. Annotate YANG extensions to define translation hints
 
+The translation hints can be defined as YANG extensions to support simple table/field name mapping or more complex data translation by overloading the default methods. 
 
