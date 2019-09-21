@@ -13,24 +13,58 @@ In either case, the default application - common-app.go - generically handles bo
 ## 1. Generate the annotation template file
 The goyang package is extended to generate the template annotation file for any input yang files. A new output format type "annotate" can be used to generate the template annotation file.
 
-The goyang usage is as below:
-`Usage: goyang [-?] [--format FORMAT] [--ignore-circdep] [--path DIR[,DIR...]] [--trace TRACEFILE] [FORMAT OPTIONS] [SOURCE] [...]
-  -?, --help  display help
-      --format=FORMAT
-              format to display: annotate, tree, types
-      --ignore-circdep
-              ignore circular dependencies between submodules
-      --path=DIR[,DIR...]
-              comma separated list of directories to add to search path
-      --trace=TRACEFILE
-              write trace into to TRACEFILE
+Add $(SONIC_MGMT_FRAMEWORK)/gopkgs/bin to the PATH to run the goyang binary.
 
- Formats:
-     annotate - generate template file for yang annotations
+goyang --format=annotate --path=/path/to/yang/models openconfig-acl.yang  > openconfig-acl-annot.yang
 
-     tree - display in a tree format
+Sample output:
+module openconfig-acl-annot {
+  
+    yang-version "1"
 
-     types - display found types
-         --types_debug  display debug information
-         --types_verbose
-                        include base information
+    namespace "http://openconfig.net/yang/annotation";
+    prefix "oc-acl-annot"
+
+    import openconfig-packet-match { prefix oc-pkt-match }
+    import openconfig-interfaces { prefix oc-if }
+    import openconfig-yang-types { prefix oc-yang }
+    import openconfig-extensions { prefix oc-ext }
+
+    deviation oc-acl:openconfig-acl {
+      deviate add {
+      }
+    }
+
+    deviation oc-acl:openconfig-acl/oc-acl:acl {
+      deviate add {
+      }
+    }
+
+    deviation oc-acl:openconfig-acl/oc-acl:acl/oc-acl:state {
+      deviate add {
+      }
+    }
+
+    deviation oc-acl:openconfig-acl/oc-acl:acl/oc-acl:state/oc-acl:counter-capability {
+      deviate add {
+      }
+    }
+
+    deviation oc-acl:openconfig-acl/oc-acl:acl/oc-acl:acl-sets {
+      deviate add {
+      }
+    }
+
+    deviation oc-acl:openconfig-acl/oc-acl:acl/oc-acl:acl-sets/oc-acl:acl-set {
+      deviate add {
+      }
+    }
+
+    deviation oc-acl:openconfig-acl/oc-acl:acl/oc-acl:acl-sets/oc-acl:acl-set/oc-acl:type {
+      deviate add {
+      }
+    }
+
+
+
+
