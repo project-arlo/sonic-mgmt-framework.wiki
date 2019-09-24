@@ -68,5 +68,37 @@ module openconfig-acl-annot {
 
 ## 2. Annotate YANG extensions to define translation hints
 
-The translation hints can be defined as YANG extensions to support simple table/field name mapping or more complex data translation by overloading the default methods. 
+The translation hints can be defined as YANG extensions to support simple table/field name mapping or more complex data translation by overloading the default methods.
+ 
+| Extensions                      | Usage |
+| ----------                      | ----- |
+| `sonic-ext:table-name [string]` | Map a YANG container/list to TABLE name |
+| `sonic-ext:field-name [string]` | Map a YANG leafy to FIELD name |
+| `sonic-ext:key-delimiter [string]` | Override the default delimiter, “&#124;” |
+| `sonic-ext:key-transformer [function]` | Overloading default method for key generation |
+| `sonic-ext:field-transformer [function]` | Overloading default method for field generation |
+| `sonic-ext:subtree-transformer [function]` | Overloading default method for the current subtree, including all descendant nodes |
+| `sonic-ext:get-transformer [function]` | Overloading default method to access data hosted in different DB – APPL_DB, COUNTER_DB etc. |
+
+e.g.
+```YANG
+deviation /oc-acl:acl/oc-acl:acl-sets/oc-acl:acl-set {
+      deviate add {
+        sonic-ext:table-name "ACL_TABLE";
+        sonic-ext:key-delimiter "_";
+      }
+    }
+
+deviation /oc-acl:acl/oc-acl:acl-sets/oc-acl:acl-set/oc-acl:acl-entries/oc-acl:acl-entry/oc-acl:actions/oc-acl:config/oc-acl:forwarding-action {
+      deviate add {
+        sonic-ext:field-name "PACKET_ACTION";
+      }
+    }
+
+deviation /oc-acl:acl/oc-acl:interfaces {
+      deviate add {
+        sonic-ext:subtree-transformer "acl_port_bindings_xfmr";
+      }
+    }
+```
 
